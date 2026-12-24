@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>Algemeen Handelsblad 27-04.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="Title" DESCRIPTION="block type Title"/><OtherTag ID="BT2" LABEL="Main" DESCRIPTION="block type Main"/><OtherTag ID="BT3" LABEL="Commentary" DESCRIPTION="block type Commentary"/><OtherTag ID="BT4" LABEL="Illustration" DESCRIPTION="block type Illustration"/><OtherTag ID="BT587" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT365" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="651"
+          HEIGHT="328"
+          PHYSICAL_IMG_NR="0"
+          ID="eSc_dummypage_">
+      <PrintSpace HPOS="0"
+                  VPOS="0"
+                  WIDTH="651"
+                  HEIGHT="328">
+        <TextBlock HPOS="5"
+                   VPOS="92"
+                   WIDTH="645"
+                   HEIGHT="235"
+                   ID="eSc_textblock_f94a067d"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="30 92 170 97 352 94 638 99 644 101 650 107 650 303 617 308 499 305 273 308 250 310 248 315 252 319 243 323 160 325 163 327 189 327 25 327 79 327 55 324 28 324 8 313 5 221 8 118 10 111 19 109 23 96 30 92"/></Shape>
+          <TextLine ID="eSc_line_fedd0b6c"
+                    BASELINE="13 293 647 307" 
+                    HPOS="12"
+                    VPOS="274"
+                    WIDTH="634"
+                    HEIGHT="35">
+            <Shape><Polygon POINTS="638 304 625 306 624 297 539 296 497 284 480 286 409 282 397 285 367 285 336 281 313 285 282 285 231 279 195 286 142 280 126 283 107 280 94 282 71 276 48 277 34 274 13 274 12 292 12 296 27 299 44 297 62 301 158 300 184 304 354 308 425 305 476 309 646 309 646 306 638 304"/></Shape>
+	    <String CONTENT="agio 511. De beurs is allerwege gesloten, uithoofde van net orerigdi"
+                    HPOS="12"
+                    VPOS="274"
+                    WIDTH="634"
+                    HEIGHT="35"
+                    WC="0.9735650678767878"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="13"
+                   VPOS="74"
+                   WIDTH="13"
+                   HEIGHT="8"
+                   ID="eSc_textblock_95222f19"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="16 74 23 75 26 77 20 82 14 82 13 75 16 74"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="80"
+                   VPOS="13"
+                   WIDTH="26"
+                   HEIGHT="12"
+                   ID="eSc_textblock_d54fde39"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="83 13 103 14 106 23 94 25 81 18 80 14 83 13"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="211"
+                   VPOS="327"
+                   WIDTH="9"
+                   HEIGHT="0"
+                   ID="eSc_textblock_1de35a58"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="211 327 220 327 220 327 211 327 211 327"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="196"
+                   VPOS="52"
+                   WIDTH="266"
+                   HEIGHT="27"
+                   ID="eSc_textblock_f475e18f"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="289 52 454 53 462 56 462 61 460 73 453 78 206 79 196 74 199 56 204 53 289 52"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="325"
+                   VPOS="87"
+                   WIDTH="13"
+                   HEIGHT="4"
+                   ID="eSc_textblock_a7165706"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="329 87 330 88 338 88 330 91 325 89 329 87"/></Shape>
+        </TextBlock>
+        <TextBlock ID="eSc_dummyblock_">
+          <TextLine ID="eSc_line_dcaf167b"
+                    BASELINE="202 72 452 73" 
+                    HPOS="201"
+                    VPOS="51"
+                    WIDTH="250"
+                    HEIGHT="29">
+            <Shape><Polygon POINTS="201 71 201 79 260 79 274 74 282 77 299 74 331 74 338 77 352 74 356 77 382 76 390 80 429 75 451 77 451 51 201 52 201 71"/></Shape>
+	    <String CONTENT="(REUTER&#x27;S OFFICE."
+                    HPOS="201"
+                    VPOS="51"
+                    WIDTH="250"
+                    HEIGHT="29"
+                    WC="0.9927735574105206"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_eb85c360"
+                    TAGREFS="LT365"
+                    BASELINE="24 111 31 112 47 112 53 112 84 113 118 113 141 114 408 113 502 114 520 114 646 115" 
+                    HPOS="23"
+                    VPOS="92"
+                    WIDTH="622"
+                    HEIGHT="27">
+            <Shape><Polygon POINTS="23 110 23 115 108 115 123 119 208 119 232 115 328 115 341 118 352 115 399 115 415 118 436 116 454 119 645 119 645 97 555 97 538 93 524 96 450 93 385 97 346 93 313 97 283 92 188 92 170 95 152 93 133 97 106 92 23 92 23 110"/></Shape>
+	    <String CONTENT="LONDEN, 26 April. Uit New-York wordt dd. 15 jl. het volgende"
+                    HPOS="23"
+                    VPOS="92"
+                    WIDTH="622"
+                    HEIGHT="27"
+                    WC="0.9903784026702245"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_106c7a14"
+                    TAGREFS="LT365"
+                    BASELINE="18 127 42 129 45 130 66 132 82 133 109 134 346 133 554 134 646 136" 
+                    HPOS="17"
+                    VPOS="115"
+                    WIDTH="628"
+                    HEIGHT="26">
+            <Shape><Polygon POINTS="17 135 64 135 89 139 185 136 229 136 242 139 299 137 329 141 386 141 409 137 454 137 472 141 495 138 504 140 520 136 561 141 645 139 645 119 560 121 538 117 521 121 464 121 440 116 375 116 343 119 324 116 287 120 274 117 209 116 196 119 170 117 159 120 124 120 100 115 81 118 68 115 18 115 17 135"/></Shape>
+	    <String CONTENT="émeld. Gisteren avond is een aanslag op het leven van den president"
+                    HPOS="17"
+                    VPOS="115"
+                    WIDTH="628"
+                    HEIGHT="26"
+                    WC="0.9969607898417641"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_c5777bd2"
+                    TAGREFS="LT365"
+                    BASELINE="11 145 38 149 48 151 71 153 88 153 167 154 201 153 267 153 427 154 436 154 613 156 627 157 645 157" 
+                    HPOS="10"
+                    VPOS="133"
+                    WIDTH="634"
+                    HEIGHT="31">
+            <Shape><Polygon POINTS="10 153 37 153 78 159 211 160 244 155 264 160 349 157 370 161 395 159 422 162 464 157 557 158 620 164 644 161 644 140 626 143 595 139 533 139 504 142 484 138 418 142 401 137 369 141 326 141 301 137 262 136 240 140 205 136 145 139 11 133 10 153"/></Shape>
+	    <String CONTENT="Lincoln gepleegd, tijdens hij de voorstelling in den schouwburg te"
+                    HPOS="10"
+                    VPOS="133"
+                    WIDTH="634"
+                    HEIGHT="31"
+                    WC="0.9883838006944368"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_e81052df"
+                    TAGREFS="LT365"
+                    BASELINE="15 167 71 173 99 174 192 174 465 175 646 177" 
+                    HPOS="14"
+                    VPOS="154"
+                    WIDTH="631"
+                    HEIGHT="28">
+            <Shape><Polygon POINTS="14 166 14 174 65 179 115 177 248 180 269 177 315 181 337 177 385 177 411 182 446 179 498 179 512 182 556 179 590 182 645 181 645 160 625 163 600 160 582 163 552 159 492 158 422 162 386 157 321 157 297 160 238 160 219 157 83 159 66 155 14 154 14 166"/></Shape>
+	    <String CONTENT="Nashington bijvoonde. Door cen pistoolschot gewond is hij heden ochtend"
+                    HPOS="14"
+                    VPOS="154"
+                    WIDTH="631"
+                    HEIGHT="28"
+                    WC="0.9881014429347615"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_e95c1824"
+                    TAGREFS="LT365"
+                    BASELINE="12 186 35 190 40 191 63 192 88 194 227 194 636 198" 
+                    HPOS="11"
+                    VPOS="175"
+                    WIDTH="624"
+                    HEIGHT="30">
+            <Shape><Polygon POINTS="11 195 34 195 55 199 150 200 165 197 223 200 234 197 329 198 363 202 380 199 460 199 478 203 539 201 627 205 635 202 635 185 423 179 407 182 356 179 320 182 293 178 270 181 239 178 126 180 118 177 80 180 12 175 11 195"/></Shape>
+	    <String CONTENT="tan de gevolgen daarvan bezvreken. In denzelfden avond is cene pogin"
+                    HPOS="11"
+                    VPOS="175"
+                    WIDTH="624"
+                    HEIGHT="30"
+                    WC="0.9888278622837627"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_f53d3321"
+                    TAGREFS="LT365"
+                    BASELINE="11 209 22 210 23 210 59 212 76 214 103 215 322 216 647 219" 
+                    HPOS="10"
+                    VPOS="196"
+                    WIDTH="636"
+                    HEIGHT="27">
+            <Shape><Polygon POINTS="10 216 156 220 198 218 275 221 298 218 342 221 419 219 445 222 477 220 490 223 646 223 646 205 619 205 605 201 586 204 572 201 525 205 503 200 458 200 440 203 429 200 403 200 365 203 329 202 317 198 278 202 263 198 240 202 207 197 189 200 156 197 125 201 113 198 83 201 49 196 11 196 10 216"/></Shape>
+	    <String CONTENT="cédaan om den Heer Seward, minister van buitenl. zaken van het leven"
+                    HPOS="10"
+                    VPOS="196"
+                    WIDTH="636"
+                    HEIGHT="27"
+                    WC="0.9978357199309529"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_9f00f3d1"
+                    TAGREFS="LT365"
+                    BASELINE="11 227 25 228 39 231 65 234 124 236 129 236 200 235 365 237 371 237 647 239" 
+                    HPOS="10"
+                    VPOS="216"
+                    WIDTH="636"
+                    HEIGHT="29">
+            <Shape><Polygon POINTS="10 226 10 236 93 241 159 241 178 238 198 242 230 239 276 242 314 239 332 243 385 244 405 240 455 244 468 241 489 244 542 242 559 245 585 242 630 245 646 243 646 221 620 225 607 222 553 221 515 224 471 221 415 222 399 219 267 222 230 221 207 217 175 220 93 220 54 216 10 216 10 226"/></Shape>
+	    <String CONTENT="le berooven; ook hij is zoo gevaarlijk gekwetst, dat aan zijn behoud"
+                    HPOS="10"
+                    VPOS="216"
+                    WIDTH="636"
+                    HEIGHT="29"
+                    WC="0.9843809192671495"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_40e9fde3"
+                    BASELINE="13 251 170 262 176 259 646 263" 
+                    HPOS="12"
+                    VPOS="235"
+                    WIDTH="633"
+                    HEIGHT="31">
+            <Shape><Polygon POINTS="12 250 12 255 40 255 72 260 263 260 279 263 358 261 369 264 390 261 440 261 589 266 645 265 645 245 562 247 515 243 491 246 473 242 431 245 419 241 350 244 292 239 276 243 212 242 196 239 146 242 124 239 63 240 47 236 12 235 12 250"/></Shape>
+	    <String CONTENT="vordt gewanhoopt. De generaal Sherman rukt steeds voorwaarts. Het"
+                    HPOS="12"
+                    VPOS="235"
+                    WIDTH="633"
+                    HEIGHT="31"
+                    WC="0.9981596552408658"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_753f0d9b"
+                    TAGREFS="LT365"
+                    BASELINE="19 271 36 271 46 273 84 276 115 277 175 276 195 277 459 279 502 280 646 280" 
+                    HPOS="18"
+                    VPOS="258"
+                    WIDTH="627"
+                    HEIGHT="26">
+            <Shape><Polygon POINTS="614 262 570 265 561 262 526 265 491 261 417 264 403 261 375 263 360 260 316 263 207 263 182 259 75 261 62 258 18 258 18 278 166 282 235 280 261 283 337 281 406 284 458 281 486 284 645 284 645 264 624 265 614 262"/></Shape>
+	    <String CONTENT="érucht dat Ralcigh was ontruimd hecft zich ten volle bevestigd. Goud"
+                    HPOS="18"
+                    VPOS="258"
+                    WIDTH="627"
+                    HEIGHT="26"
+                    WC="0.9854552547136942"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_bdfda8dc"
+                    TAGREFS="LT365"
+                    BASELINE="13 309 33 310 48 313 78 316 89 317 243 319" 
+                    HPOS="12"
+                    VPOS="297"
+                    WIDTH="230"
+                    HEIGHT="27">
+            <Shape><Polygon POINTS="12 316 79 318 84 322 103 320 119 323 158 321 198 324 211 321 229 324 233 321 242 323 242 305 229 305 224 301 209 304 176 300 140 303 128 299 116 302 67 302 50 297 41 301 31 297 13 297 12 316"/></Shape>
+	    <String CONTENT="ran den president Lincoln,"
+                    HPOS="12"
+                    VPOS="297"
+                    WIDTH="230"
+                    HEIGHT="27"
+                    WC="0.9953100979328156"></String>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

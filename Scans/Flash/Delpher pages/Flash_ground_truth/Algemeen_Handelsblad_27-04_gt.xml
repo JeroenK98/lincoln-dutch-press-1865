@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>Algemeen_Handelsblad_27-04.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1"><processingStepDescription>Manual diplomatic transcription (ground truth); line coordinates measured, baselines approximate</processingStepDescription></Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="651" HEIGHT="328" PHYSICAL_IMG_NR="0" ID="page_Algemeen_Handelsblad_27-04">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="651" HEIGHT="328">
+        <TextBlock ID="gt_block_1" TAGREFS="BT1" HPOS="7" VPOS="11" WIDTH="641" HEIGHT="315">
+          <Shape><Polygon POINTS="7 11 648 11 648 326 7 326"/></Shape>
+          <TextLine ID="gt_line_1" TAGREFS="LT1" BASELINE="80 46 575 46" HPOS="80" VPOS="11" WIDTH="495" HEIGHT="41">
+            <Shape><Polygon POINTS="80 11 575 11 575 52 80 52"/></Shape>
+            <String CONTENT="TELEGRAMMEN." HPOS="80" VPOS="11" WIDTH="495" HEIGHT="41"/>
+          </TextLine>
+          <TextLine ID="gt_line_2" TAGREFS="LT1" BASELINE="202 71 457 71" HPOS="202" VPOS="53" WIDTH="255" HEIGHT="25">
+            <Shape><Polygon POINTS="202 53 457 53 457 78 202 78"/></Shape>
+            <String CONTENT="(REUTER'S OFFICE.)" HPOS="202" VPOS="53" WIDTH="255" HEIGHT="25"/>
+          </TextLine>
+          <TextLine ID="gt_line_3" TAGREFS="LT1" BASELINE="27 113 648 113" HPOS="27" VPOS="93" WIDTH="621" HEIGHT="24">
+            <Shape><Polygon POINTS="27 93 648 93 648 117 27 117"/></Shape>
+            <String CONTENT="LONDEN, 26 April. Uit New-York wordt dd. 15 jl. het volgende" HPOS="27" VPOS="93" WIDTH="621" HEIGHT="24"/>
+          </TextLine>
+          <TextLine ID="gt_line_4" TAGREFS="LT1" BASELINE="10 134 648 134" HPOS="10" VPOS="116" WIDTH="638" HEIGHT="23">
+            <Shape><Polygon POINTS="10 116 648 116 648 139 10 139"/></Shape>
+            <String CONTENT="gemeld. Gisteren avond is een aanslag op het leven van den president" HPOS="10" VPOS="116" WIDTH="638" HEIGHT="23"/>
+          </TextLine>
+          <TextLine ID="gt_line_5" TAGREFS="LT1" BASELINE="10 155 648 155" HPOS="10" VPOS="138" WIDTH="638" HEIGHT="22">
+            <Shape><Polygon POINTS="10 138 648 138 648 160 10 160"/></Shape>
+            <String CONTENT="Lincoln gepleegd, tijdens hij de voorstelling in den schouwburg te" HPOS="10" VPOS="138" WIDTH="638" HEIGHT="22"/>
+          </TextLine>
+          <TextLine ID="gt_line_6" TAGREFS="LT1" BASELINE="10 176 648 176" HPOS="10" VPOS="158" WIDTH="638" HEIGHT="23">
+            <Shape><Polygon POINTS="10 158 648 158 648 181 10 181"/></Shape>
+            <String CONTENT="Washington bijwoonde. Door een pistoolschot gewond is hij heden ochtend" HPOS="10" VPOS="158" WIDTH="638" HEIGHT="23"/>
+          </TextLine>
+          <TextLine ID="gt_line_7" TAGREFS="LT1" BASELINE="9 196 648 196" HPOS="9" VPOS="180" WIDTH="639" HEIGHT="23">
+            <Shape><Polygon POINTS="9 180 648 180 648 203 9 203"/></Shape>
+            <String CONTENT="aan de gevolgen daarvan bezweken. In denzelfden avond is eene poging" HPOS="9" VPOS="180" WIDTH="639" HEIGHT="23"/>
+          </TextLine>
+          <TextLine ID="gt_line_8" TAGREFS="LT1" BASELINE="9 217 648 217" HPOS="9" VPOS="201" WIDTH="639" HEIGHT="22">
+            <Shape><Polygon POINTS="9 201 648 201 648 223 9 223"/></Shape>
+            <String CONTENT="gedaan om den Heer Seward, minister van buitenl. zaken van het leven" HPOS="9" VPOS="201" WIDTH="639" HEIGHT="22"/>
+          </TextLine>
+          <TextLine ID="gt_line_9" TAGREFS="LT1" BASELINE="9 239 648 239" HPOS="9" VPOS="222" WIDTH="639" HEIGHT="23">
+            <Shape><Polygon POINTS="9 222 648 222 648 245 9 245"/></Shape>
+            <String CONTENT="te berooven; ook hij is zoo gevaarlijk gekwetst, dat aan zijn behoud" HPOS="9" VPOS="222" WIDTH="639" HEIGHT="23"/>
+          </TextLine>
+          <TextLine ID="gt_line_10" TAGREFS="LT1" BASELINE="9 259 648 259" HPOS="9" VPOS="243" WIDTH="639" HEIGHT="22">
+            <Shape><Polygon POINTS="9 243 648 243 648 265 9 265"/></Shape>
+            <String CONTENT="wordt gewanhoopt. De generaal Sherman rukt steeds voorwaarts. Het" HPOS="9" VPOS="243" WIDTH="639" HEIGHT="22"/>
+          </TextLine>
+          <TextLine ID="gt_line_11" TAGREFS="LT1" BASELINE="9 280 648 280" HPOS="9" VPOS="264" WIDTH="639" HEIGHT="23">
+            <Shape><Polygon POINTS="9 264 648 264 648 287 9 287"/></Shape>
+            <String CONTENT="gerucht dat Raleigh was ontruimd heeft zich ten volle bevestigd. Goud" HPOS="9" VPOS="264" WIDTH="639" HEIGHT="23"/>
+          </TextLine>
+          <TextLine ID="gt_line_12" TAGREFS="LT1" BASELINE="7 300 648 300" HPOS="7" VPOS="285" WIDTH="641" HEIGHT="23">
+            <Shape><Polygon POINTS="7 285 648 285 648 308 7 308"/></Shape>
+            <String CONTENT="agio 51½. De beurs is allerwege gesloten, uithoofde van het overlijden" HPOS="7" VPOS="285" WIDTH="641" HEIGHT="23"/>
+          </TextLine>
+          <TextLine ID="gt_line_13" TAGREFS="LT1" BASELINE="9 325 246 325" HPOS="9" VPOS="305" WIDTH="237" HEIGHT="21">
+            <Shape><Polygon POINTS="9 305 246 305 246 326 9 326"/></Shape>
+            <String CONTENT="van den president Lincoln." HPOS="9" VPOS="305" WIDTH="237" HEIGHT="21"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

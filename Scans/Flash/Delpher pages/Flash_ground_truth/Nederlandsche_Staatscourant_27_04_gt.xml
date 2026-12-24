@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>Nederlandsche_Staatscourant_27_04.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1"><processingStepDescription>Manual diplomatic transcription (ground truth); line coordinates measured, baselines approximate</processingStepDescription></Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="988" HEIGHT="294" PHYSICAL_IMG_NR="0" ID="page_Nederlandsche_Staatscourant_27_04">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="988" HEIGHT="294">
+        <TextBlock ID="gt_block_1" TAGREFS="BT1" HPOS="11" VPOS="3" WIDTH="970" HEIGHT="287">
+          <Shape><Polygon POINTS="11 3 981 3 981 290 11 290"/></Shape>
+          <TextLine ID="gt_line_1" TAGREFS="LT1" BASELINE="43 28 980 28" HPOS="43" VPOS="3" WIDTH="937" HEIGHT="33">
+            <Shape><Polygon POINTS="43 3 980 3 980 36 43 36"/></Shape>
+            <String CONTENT="New York, 15 April. Gisteren avond is in den schouwburg te" HPOS="43" VPOS="3" WIDTH="937" HEIGHT="33"/>
+          </TextLine>
+          <TextLine ID="gt_line_2" TAGREFS="LT1" BASELINE="13 59 980 59" HPOS="13" VPOS="35" WIDTH="967" HEIGHT="33">
+            <Shape><Polygon POINTS="13 35 980 35 980 68 13 68"/></Shape>
+            <String CONTENT="Washington een pistoolschot op den President Lincoln gelost, die heden" HPOS="13" VPOS="35" WIDTH="967" HEIGHT="33"/>
+          </TextLine>
+          <TextLine ID="gt_line_3" TAGREFS="LT1" BASELINE="13 93 980 93" HPOS="13" VPOS="66" WIDTH="967" HEIGHT="33">
+            <Shape><Polygon POINTS="13 66 980 66 980 99 13 99"/></Shape>
+            <String CONTENT="morgen aan de bekomen wonde overleden is. Bijna gelijktijdig is een" HPOS="13" VPOS="66" WIDTH="967" HEIGHT="33"/>
+          </TextLine>
+          <TextLine ID="gt_line_4" TAGREFS="LT1" BASELINE="13 120 980 120" HPOS="13" VPOS="98" WIDTH="967" HEIGHT="33">
+            <Shape><Polygon POINTS="13 98 980 98 980 131 13 131"/></Shape>
+            <String CONTENT="aanslag op het leven van den heer Seward gedaan, wiens toestand als" HPOS="13" VPOS="98" WIDTH="967" HEIGHT="33"/>
+          </TextLine>
+          <TextLine ID="gt_line_5" TAGREFS="LT1" BASELINE="14 156 376 156" HPOS="14" VPOS="130" WIDTH="362" HEIGHT="32">
+            <Shape><Polygon POINTS="14 130 376 130 376 162 14 162"/></Shape>
+            <String CONTENT="hopeloos beschouwd wordt." HPOS="14" VPOS="130" WIDTH="362" HEIGHT="32"/>
+          </TextLine>
+          <TextLine ID="gt_line_6" TAGREFS="LT1" BASELINE="43 182 980 182" HPOS="43" VPOS="160" WIDTH="937" HEIGHT="34">
+            <Shape><Polygon POINTS="43 160 980 160 980 194 43 194"/></Shape>
+            <String CONTENT="Sherman rukt steeds voort. Het berigt van de ontruiming van" HPOS="43" VPOS="160" WIDTH="937" HEIGHT="34"/>
+          </TextLine>
+          <TextLine ID="gt_line_7" TAGREFS="LT1" BASELINE="12 218 350 218" HPOS="12" VPOS="192" WIDTH="338" HEIGHT="33">
+            <Shape><Polygon POINTS="12 192 350 192 350 225 12 225"/></Shape>
+            <String CONTENT="Raleigh wordt bevestigd." HPOS="12" VPOS="192" WIDTH="338" HEIGHT="33"/>
+          </TextLine>
+          <TextLine ID="gt_line_8" TAGREFS="LT1" BASELINE="42 244 981 244" HPOS="42" VPOS="223" WIDTH="939" HEIGHT="33">
+            <Shape><Polygon POINTS="42 223 981 223 981 256 42 256"/></Shape>
+            <String CONTENT="Goud-agio 51½. De beurs is wegens den dood van den President" HPOS="42" VPOS="223" WIDTH="939" HEIGHT="33"/>
+          </TextLine>
+          <TextLine ID="gt_line_9" TAGREFS="LT1" BASELINE="11 281 238 281" HPOS="11" VPOS="257" WIDTH="227" HEIGHT="33">
+            <Shape><Polygon POINTS="11 257 238 257 238 290 11 290"/></Shape>
+            <String CONTENT="Lincoln gesloten." HPOS="11" VPOS="257" WIDTH="227" HEIGHT="33"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

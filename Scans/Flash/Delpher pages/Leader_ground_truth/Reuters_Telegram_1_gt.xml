@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>Reuters_Telegram_1.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1"><processingStepDescription>Manual diplomatic transcription (ground truth); line coordinates measured, baselines approximate</processingStepDescription></Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="692" HEIGHT="247" PHYSICAL_IMG_NR="0" ID="page_Reuters_Telegram_1">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="692" HEIGHT="247">
+        <TextBlock ID="gt_block_1" TAGREFS="BT1" HPOS="13" VPOS="10" WIDTH="669" HEIGHT="230">
+          <Shape><Polygon POINTS="13 10 682 10 682 240 13 240"/></Shape>
+          <TextLine ID="gt_line_1" TAGREFS="LT1" BASELINE="183 34 517 34" HPOS="183" VPOS="10" WIDTH="334" HEIGHT="27">
+            <Shape><Polygon POINTS="183 10 517 10 517 37 183 37"/></Shape>
+            <String CONTENT="ANOTHER ACCOUNT." HPOS="183" VPOS="10" WIDTH="334" HEIGHT="27"/>
+          </TextLine>
+          <TextLine ID="gt_line_2" TAGREFS="LT1" BASELINE="58 76 640 76" HPOS="58" VPOS="52" WIDTH="582" HEIGHT="32">
+            <Shape><Polygon POINTS="58 52 640 52 640 84 58 84"/></Shape>
+            <String CONTENT="(By Telegram through Mr Reuter's Office.)" HPOS="58" VPOS="52" WIDTH="582" HEIGHT="32"/>
+          </TextLine>
+          <TextLine ID="gt_line_3" TAGREFS="LT1" BASELINE="267 115 651 115" HPOS="267" VPOS="94" WIDTH="384" HEIGHT="30">
+            <Shape><Polygon POINTS="267 94 651 94 651 124 267 124"/></Shape>
+            <String CONTENT="New York, 15th April, 9 a.m." HPOS="267" VPOS="94" WIDTH="384" HEIGHT="30"/>
+          </TextLine>
+          <TextLine ID="gt_line_4" TAGREFS="LT1" BASELINE="42 146 682 146" HPOS="42" VPOS="123" WIDTH="640" HEIGHT="31">
+            <Shape><Polygon POINTS="42 123 682 123 682 154 42 154"/></Shape>
+            <String CONTENT="President Lincoln was shot by an assassin last" HPOS="42" VPOS="123" WIDTH="640" HEIGHT="31"/>
+          </TextLine>
+          <TextLine ID="gt_line_5" TAGREFS="LT1" BASELINE="13 176 392 176" HPOS="13" VPOS="154" WIDTH="379" HEIGHT="29">
+            <Shape><Polygon POINTS="13 154 392 154 392 183 13 183"/></Shape>
+            <String CONTENT="night, and died this morning." HPOS="13" VPOS="154" WIDTH="379" HEIGHT="29"/>
+          </TextLine>
+          <TextLine ID="gt_line_6" TAGREFS="LT1" BASELINE="42 205 680 205" HPOS="42" VPOS="183" WIDTH="638" HEIGHT="31">
+            <Shape><Polygon POINTS="42 183 680 183 680 214 42 214"/></Shape>
+            <String CONTENT="An attempt was likewise made to assassinate Mr" HPOS="42" VPOS="183" WIDTH="638" HEIGHT="31"/>
+          </TextLine>
+          <TextLine ID="gt_line_7" TAGREFS="LT1" BASELINE="14 234 512 234" HPOS="14" VPOS="213" WIDTH="498" HEIGHT="27">
+            <Shape><Polygon POINTS="14 213 512 213 512 240 14 240"/></Shape>
+            <String CONTENT="Seward, and he is not expected to live." HPOS="14" VPOS="213" WIDTH="498" HEIGHT="27"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

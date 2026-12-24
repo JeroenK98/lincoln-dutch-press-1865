@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>Reuters_Telegram_2.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1"><processingStepDescription>Manual diplomatic transcription (ground truth); line coordinates measured, baselines approximate</processingStepDescription></Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="692" HEIGHT="124" PHYSICAL_IMG_NR="0" ID="page_Reuters_Telegram_2">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="692" HEIGHT="124">
+        <TextBlock ID="gt_block_1" TAGREFS="BT1" HPOS="10" VPOS="1" WIDTH="677" HEIGHT="121">
+          <Shape><Polygon POINTS="10 1 687 1 687 122 10 122"/></Shape>
+          <TextLine ID="gt_line_1" TAGREFS="LT1" BASELINE="42 25 687 25" HPOS="42" VPOS="1" WIDTH="645" HEIGHT="31">
+            <Shape><Polygon POINTS="42 1 687 1 687 32 42 32"/></Shape>
+            <String CONTENT="Business is almost entirely suspended on account" HPOS="42" VPOS="1" WIDTH="645" HEIGHT="31"/>
+          </TextLine>
+          <TextLine ID="gt_line_2" TAGREFS="LT1" BASELINE="11 54 685 54" HPOS="11" VPOS="31" WIDTH="674" HEIGHT="31">
+            <Shape><Polygon POINTS="11 31 685 31 685 62 11 62"/></Shape>
+            <String CONTENT="of Lincoln's assassination. The stock and gold" HPOS="11" VPOS="31" WIDTH="674" HEIGHT="31"/>
+          </TextLine>
+          <TextLine ID="gt_line_3" TAGREFS="LT1" BASELINE="12 83 685 83" HPOS="12" VPOS="60" WIDTH="673" HEIGHT="32">
+            <Shape><Polygon POINTS="12 60 685 60 685 92 12 92"/></Shape>
+            <String CONTENT="boards will not meet to-day. Gold is selling in the" HPOS="12" VPOS="60" WIDTH="673" HEIGHT="32"/>
+          </TextLine>
+          <TextLine ID="gt_line_4" TAGREFS="LT1" BASELINE="10 112 194 112" HPOS="10" VPOS="92" WIDTH="184" HEIGHT="30">
+            <Shape><Polygon POINTS="10 92 194 92 194 122 10 122"/></Shape>
+            <String CONTENT="street at 151½." HPOS="10" VPOS="92" WIDTH="184" HEIGHT="30"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

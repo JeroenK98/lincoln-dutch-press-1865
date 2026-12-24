@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>Nederlandsche Staatscourant 27_04.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="Title" DESCRIPTION="block type Title"/><OtherTag ID="BT2" LABEL="Main" DESCRIPTION="block type Main"/><OtherTag ID="BT3" LABEL="Commentary" DESCRIPTION="block type Commentary"/><OtherTag ID="BT4" LABEL="Illustration" DESCRIPTION="block type Illustration"/><OtherTag ID="BT587" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT365" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="988"
+          HEIGHT="294"
+          PHYSICAL_IMG_NR="2"
+          ID="eSc_dummypage_">
+      <PrintSpace HPOS="0"
+                  VPOS="0"
+                  WIDTH="988"
+                  HEIGHT="294">
+        <TextBlock HPOS="10"
+                   VPOS="2"
+                   WIDTH="975"
+                   HEIGHT="282"
+                   ID="eSc_textblock_73ebe90a"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="399 2 436 3 445 7 497 8 517 11 527 8 614 9 622 7 617 6 616 3 623 3 625 4 624 7 631 9 656 11 662 7 662 5 669 5 672 9 697 13 708 13 715 9 756 12 765 15 796 9 800 4 808 4 810 9 817 10 867 9 874 7 873 5 883 9 938 11 952 11 964 7 978 12 977 22 963 23 947 18 931 24 840 26 939 27 934 29 934 33 959 33 967 39 979 41 981 50 980 49 974 54 967 54 978 56 976 59 937 59 930 63 959 64 961 67 973 70 977 73 978 88 959 88 970 89 967 91 972 92 974 96 981 98 984 106 983 119 982 122 929 121 878 123 836 123 823 120 819 120 821 121 816 122 817 123 789 124 727 122 717 127 655 125 641 126 634 129 619 129 616 125 510 123 503 122 433 122 424 120 388 124 385 126 385 133 380 137 382 154 439 159 445 163 440 170 441 174 438 178 441 180 437 180 437 184 416 186 353 186 338 190 318 189 318 193 327 200 352 205 353 214 348 219 395 221 425 225 428 220 435 218 441 224 469 228 580 227 586 223 595 222 602 224 603 227 631 227 639 231 652 222 700 222 703 226 719 229 787 229 794 222 800 222 805 228 829 228 837 232 840 237 846 237 852 235 856 220 877 220 881 224 882 221 895 223 914 219 934 218 979 222 983 228 985 238 982 240 985 243 925 246 857 245 850 240 838 239 804 242 831 244 825 246 789 246 784 244 788 242 786 240 778 240 771 243 774 245 770 246 737 247 718 245 720 242 714 240 712 243 714 244 712 246 692 248 650 248 638 246 637 243 631 243 630 246 623 248 529 248 525 252 517 252 509 252 508 249 502 247 472 246 370 248 271 247 262 248 250 256 239 257 233 264 235 274 229 276 231 278 210 283 160 284 140 281 144 278 133 278 132 279 135 281 133 283 127 284 125 278 119 276 11 276 11 261 13 259 29 261 39 258 42 261 44 258 77 257 75 255 41 252 43 250 52 250 36 246 35 228 41 226 29 222 11 221 13 218 32 218 10 216 11 197 16 194 25 196 39 192 36 167 15 162 11 158 11 81 37 75 33 68 19 67 15 64 12 44 73 39 70 36 42 35 73 32 54 30 48 33 44 31 39 24 41 10 67 9 73 11 73 14 107 17 135 14 121 12 121 10 142 10 136 14 187 16 203 21 216 18 224 22 225 27 148 29 130 28 126 22 123 28 111 29 100 33 107 37 102 40 107 42 153 39 157 39 158 34 163 36 169 34 175 38 178 36 181 44 184 40 186 43 194 43 197 36 208 34 212 45 223 47 224 44 217 39 223 38 222 36 231 39 233 35 237 34 239 36 262 36 269 32 273 34 279 32 313 33 321 30 322 32 325 32 325 30 331 30 332 33 346 34 398 32 382 27 382 18 382 11 388 4 399 2"/></Shape>
+          <TextLine ID="eSc_line_25337609"
+                    BASELINE="14 100 976 94" 
+                    HPOS="13"
+                    VPOS="90"
+                    WIDTH="962"
+                    HEIGHT="12">
+            <Shape><Polygon POINTS="971 92 746 90 423 92 205 96 64 95 13 99 85 102 183 99 422 100 500 97 783 98 975 95 975 91 971 92"/></Shape>
+	    <String CONTENT="DTV"
+                    HPOS="13"
+                    VPOS="90"
+                    WIDTH="962"
+                    HEIGHT="12"
+                    WC="0.9843144218126932"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_8ea47695"
+                    BASELINE="16 131 977 124" 
+                    HPOS="15"
+                    VPOS="121"
+                    WIDTH="961"
+                    HEIGHT="11">
+            <Shape><Polygon POINTS="976 121 724 122 718 125 718 122 640 126 640 123 564 123 15 127 15 131 240 132 265 129 465 127 633 129 802 125 897 126 976 124 976 121"/></Shape>
+	    <String CONTENT="O"
+                    HPOS="15"
+                    VPOS="121"
+                    WIDTH="961"
+                    HEIGHT="11"
+                    WC="0.9618189930915833"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_96630022"
+                    BASELINE="43 190 972 184" 
+                    HPOS="42"
+                    VPOS="176"
+                    WIDTH="929"
+                    HEIGHT="18">
+            <Shape><Polygon POINTS="434 184 344 187 343 183 262 185 194 176 42 176 43 194 139 190 184 192 212 189 618 190 746 186 971 188 971 181 900 178 884 181 434 184"/></Shape>
+	    <String CONTENT="Suermian Tu"
+                    HPOS="42"
+                    VPOS="176"
+                    WIDTH="929"
+                    HEIGHT="18"
+                    WC="0.9988436915657737"></String>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="713"
+                   VPOS="5"
+                   WIDTH="5"
+                   HEIGHT="2"
+                   ID="eSc_textblock_d2dc44cd"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="715 5 718 5 718 7 713 7 715 5"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="950"
+                   VPOS="27"
+                   WIDTH="1"
+                   HEIGHT="0"
+                   ID="eSc_textblock_7853b725"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="951 27 951 27 950 27 950 27 951 27"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="952"
+                   VPOS="26"
+                   WIDTH="15"
+                   HEIGHT="1"
+                   ID="eSc_textblock_6134fc2d"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="955 26 967 27 967 27 952 27 955 26"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="979"
+                   VPOS="81"
+                   WIDTH="1"
+                   HEIGHT="3"
+                   ID="eSc_textblock_a93d43cb"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="979 81 980 82 980 84 979 84 979 81"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="979"
+                   VPOS="87"
+                   WIDTH="1"
+                   HEIGHT="1"
+                   ID="eSc_textblock_7910d82e"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="980 87 980 88 979 88 979 87 980 87"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="41"
+                   VPOS="278"
+                   WIDTH="68"
+                   HEIGHT="6"
+                   ID="eSc_textblock_cfc9d054"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="81 278 109 280 97 281 108 283 95 284 41 283 81 278"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="122"
+                   VPOS="280"
+                   WIDTH="1"
+                   HEIGHT="1"
+                   ID="eSc_textblock_f8fdeace"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="122 280 123 280 123 281 122 281 122 280"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="458"
+                   VPOS="156"
+                   WIDTH="457"
+                   HEIGHT="31"
+                   ID="eSc_textblock_16b7e7c7"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="477 156 531 160 535 161 533 163 536 165 541 163 540 160 547 159 591 159 612 162 633 168 646 165 686 165 703 169 710 166 715 160 725 160 729 165 761 167 790 162 821 162 842 158 851 160 853 163 907 164 912 165 915 170 908 172 908 176 900 178 806 179 891 181 826 184 756 183 722 185 711 184 705 182 706 180 696 179 692 180 689 184 682 185 641 186 636 181 629 180 617 185 596 187 541 183 518 186 484 185 460 180 458 177 465 175 471 167 471 158 477 156"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="713"
+                   VPOS="246"
+                   WIDTH="1"
+                   HEIGHT="0"
+                   ID="eSc_textblock_9dc3c277"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="714 246 714 246 713 246 713 246 714 246"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="893"
+                   VPOS="181"
+                   WIDTH="4"
+                   HEIGHT="1"
+                   ID="eSc_textblock_c98e2837"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="893 181 897 181 897 182 894 182 893 181"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="937"
+                   VPOS="180"
+                   WIDTH="4"
+                   HEIGHT="1"
+                   ID="eSc_textblock_69e6499d"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="937 180 941 180 941 180 937 181 937 180"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="934"
+                   VPOS="164"
+                   WIDTH="34"
+                   HEIGHT="5"
+                   ID="eSc_textblock_5e9d51be"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="937 164 968 164 968 166 962 169 938 169 934 167 937 164"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="225"
+                   VPOS="4"
+                   WIDTH="125"
+                   HEIGHT="23"
+                   ID="eSc_textblock_926bfe8a"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="332 4 343 7 337 13 337 17 350 21 350 24 299 27 226 27 225 11 230 8 252 7 267 10 265 13 271 14 271 10 279 7 311 9 332 4"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="972"
+                   VPOS="164"
+                   WIDTH="1"
+                   HEIGHT="3"
+                   ID="eSc_textblock_33d85aa2"
+                   TAGREFS="BT587">
+          <Shape><Polygon POINTS="973 164 973 167 972 167 972 164 973 164"/></Shape>
+        </TextBlock>
+        <TextBlock ID="eSc_dummyblock_">
+          <TextLine ID="eSc_line_010b88c1"
+                    BASELINE="46 37 968 30" 
+                    HPOS="45"
+                    VPOS="26"
+                    WIDTH="922"
+                    HEIGHT="16">
+            <Shape><Polygon POINTS="45 36 45 42 137 42 141 41 174 38 203 39 203 39 240 36 291 40 298 40 298 40 303 39 325 36 364 35 403 36 403 36 465 34 641 33 690 34 691 34 704 32 805 33 806 33 887 31 904 33 927 36 927 36 948 32 952 32 967 32 967 29 967 26 45 34 45 36"/></Shape>
+	    <String CONTENT=""
+                    HPOS="45"
+                    VPOS="26"
+                    WIDTH="922"
+                    HEIGHT="16"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_cddf8218"
+                    BASELINE="20 68 976 60" 
+                    HPOS="19"
+                    VPOS="56"
+                    WIDTH="956"
+                    HEIGHT="14">
+            <Shape><Polygon POINTS="19 67 146 70 169 67 250 69 306 66 392 67 429 64 542 63 586 65 660 62 743 65 802 61 975 62 975 56 19 64 19 67"/></Shape>
+	    <String CONTENT="TI"
+                    HPOS="19"
+                    VPOS="56"
+                    WIDTH="956"
+                    HEIGHT="14"
+                    WC="0.9986141920089722"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_8d0869da"
+                    BASELINE="14 163 380 160" 
+                    HPOS="13"
+                    VPOS="157"
+                    WIDTH="366"
+                    HEIGHT="8">
+            <Shape><Polygon POINTS="13 162 73 165 318 161 347 163 379 161 379 157 25 158 13 159 13 162"/></Shape>
+	    <String CONTENT=""
+                    HPOS="13"
+                    VPOS="157"
+                    WIDTH="366"
+                    HEIGHT="8"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_f679c1c3"
+                    BASELINE="20 224 347 220" 
+                    HPOS="19"
+                    VPOS="214"
+                    WIDTH="327"
+                    HEIGHT="13">
+            <Shape><Polygon POINTS="19 223 19 227 58 224 96 227 116 223 150 225 160 222 193 224 215 221 240 224 298 220 327 224 346 220 346 216 338 217 332 214 262 218 253 216 106 220 81 218 19 220 19 223"/></Shape>
+	    <String CONTENT="T"
+                    HPOS="19"
+                    VPOS="214"
+                    WIDTH="327"
+                    HEIGHT="13"
+                    WC="0.9986623525619507"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_01b6e5ca"
+                    BASELINE="48 254 976 247" 
+                    HPOS="47"
+                    VPOS="242"
+                    WIDTH="928"
+                    HEIGHT="38">
+            <Shape><Polygon POINTS="47 253 47 280 256 278 421 253 527 257 641 251 686 256 768 257 870 255 895 252 946 254 975 251 975 244 947 242 805 245 512 245 279 249 246 247 47 249 47 253"/></Shape>
+	    <String CONTENT="acoln gesloten.  "
+                    HPOS="47"
+                    VPOS="242"
+                    WIDTH="928"
+                    HEIGHT="38"
+                    WC="0.9851203315398273"></String>
+          </TextLine>
+          <TextLine ID="eSc_line_75e9a43c"
+                    BASELINE="16 283 235 284" 
+                    HPOS="15"
+                    VPOS="259"
+                    WIDTH="219"
+                    HEIGHT="34">
+            <Shape><Polygon POINTS="15 282 15 288 30 292 52 288 64 292 79 288 125 293 151 293 158 289 176 288 234 290 234 280 145 280 139 275 130 276 121 272 103 260 58 262 15 259 15 282"/></Shape>
+	    <String CONTENT="Lincoln g.."
+                    HPOS="15"
+                    VPOS="259"
+                    WIDTH="219"
+                    HEIGHT="34"
+                    WC="0.9946471669457175"></String>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

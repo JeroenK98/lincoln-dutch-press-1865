@@ -1,0 +1,27 @@
+﻿source,text,cer,cer_joined,wer,characters,edits,substituted,missed,added
+claude_draft,algemeen_handelsblad_27_04,0.0000,0.0000,0.0000,741,0,0,0,0
+claude_draft,bredasche_courant_30_04_1,0.0005,0.0005,0.0029,2173,1,1,0,0
+claude_draft,bredasche_courant_30_04_2,0.0011,0.0011,0.0074,2638,3,3,0,0
+claude_draft,dagblad_zh_sgravenhage_27_04,0.0000,0.0000,0.0000,615,0,0,0,0
+claude_draft,hc_1,0.0000,0.0000,0.0000,2434,0,0,0,0
+claude_draft,hc_2,0.0000,0.0000,0.0000,3271,0,0,0,0
+claude_draft,nederlandsche_staatscourant_27_04,0.0000,0.0000,0.0000,455,0,0,0,0
+claude_draft,nederlandsche_staatscourant_29_04_1,0.0029,0.0029,0.0179,2104,6,6,0,0
+claude_draft,nederlandsche_staatscourant_29_04_2,0.0012,0.0012,0.0075,3410,4,4,0,0
+claude_draft,nrc_27_04,0.0000,0.0000,0.0000,488,0,0,0,0
+claude_draft,rc_27_04,0.0000,0.0000,0.0000,470,0,0,0,0
+claude_draft,TOTAL,0.0007,0.0007,0.0048,18799,14,14,0,0
+claude_draft,TOTAL without failed segmentation,0.0008,0.0008,0.0049,18344,14,14,0,0
+escriptorium_catmus,algemeen_handelsblad_27_04,0.0553,0.0553,0.1810,741,41,21,19,1
+escriptorium_catmus,bredasche_courant_30_04_1,0.0037,0.0037,0.0147,2173,8,4,2,2
+escriptorium_catmus,bredasche_courant_30_04_2,0.0038,0.0038,0.0198,2638,10,6,3,1
+escriptorium_catmus,dagblad_zh_sgravenhage_27_04,0.0081,0.0082,0.0632,615,5,2,2,1
+escriptorium_catmus,hc_1,0.0074,0.0075,0.0447,2434,18,8,10,0
+escriptorium_catmus,hc_2,0.0031,0.0031,0.0177,3271,10,7,3,0
+escriptorium_catmus,nederlandsche_staatscourant_27_04,0.9187,0.9187,0.9863,455,418,13,405,0
+escriptorium_catmus,nederlandsche_staatscourant_29_04_1,0.0038,0.0038,0.0239,2104,8,7,1,0
+escriptorium_catmus,nederlandsche_staatscourant_29_04_2,0.0047,0.0047,0.0302,3410,16,12,4,0
+escriptorium_catmus,nrc_27_04,0.2561,0.2551,0.4211,488,125,16,109,0
+escriptorium_catmus,rc_27_04,0.0574,0.0577,0.1486,470,27,9,18,0
+escriptorium_catmus,TOTAL,0.0365,0.0367,0.0699,18799,686,105,576,5
+escriptorium_catmus,TOTAL without failed segmentation,0.0146,0.0146,0.0465,18344,268,92,171,5

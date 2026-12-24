@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>Reuters_Telegram_3.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1"><processingStepDescription>Manual diplomatic transcription (ground truth); line coordinates measured, baselines approximate</processingStepDescription></Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT1" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT1" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="688" HEIGHT="185" PHYSICAL_IMG_NR="0" ID="page_Reuters_Telegram_3">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="688" HEIGHT="185">
+        <TextBlock ID="gt_block_1" TAGREFS="BT1" HPOS="12" VPOS="3" WIDTH="667" HEIGHT="179">
+          <Shape><Polygon POINTS="12 3 679 3 679 182 12 182"/></Shape>
+          <TextLine ID="gt_line_1" TAGREFS="LT1" BASELINE="254 26 648 26" HPOS="254" VPOS="3" WIDTH="394" HEIGHT="31">
+            <Shape><Polygon POINTS="254 3 648 3 648 34 254 34"/></Shape>
+            <String CONTENT="New York, 15th April (Noon)." HPOS="254" VPOS="3" WIDTH="394" HEIGHT="31"/>
+          </TextLine>
+          <TextLine ID="gt_line_2" TAGREFS="LT1" BASELINE="40 58 679 58" HPOS="40" VPOS="34" WIDTH="639" HEIGHT="29">
+            <Shape><Polygon POINTS="40 34 679 34 679 63 40 63"/></Shape>
+            <String CONTENT="General Sherman moved in three columns from" HPOS="40" VPOS="34" WIDTH="639" HEIGHT="29"/>
+          </TextLine>
+          <TextLine ID="gt_line_3" TAGREFS="LT1" BASELINE="14 87 679 87" HPOS="14" VPOS="63" WIDTH="665" HEIGHT="30">
+            <Shape><Polygon POINTS="14 63 679 63 679 93 14 93"/></Shape>
+            <String CONTENT="Goldsboro', on the 9th inst. Johnstone evacuated" HPOS="14" VPOS="63" WIDTH="665" HEIGHT="30"/>
+          </TextLine>
+          <TextLine ID="gt_line_4" TAGREFS="LT1" BASELINE="14 116 679 116" HPOS="14" VPOS="94" WIDTH="665" HEIGHT="30">
+            <Shape><Polygon POINTS="14 94 679 94 679 124 14 124"/></Shape>
+            <String CONTENT="Raleigh and moved west of the town, leaving it in" HPOS="14" VPOS="94" WIDTH="665" HEIGHT="30"/>
+          </TextLine>
+          <TextLine ID="gt_line_5" TAGREFS="LT1" BASELINE="12 147 679 147" HPOS="12" VPOS="124" WIDTH="667" HEIGHT="30">
+            <Shape><Polygon POINTS="12 124 679 124 679 154 12 154"/></Shape>
+            <String CONTENT="possession of Hampton's cavalry. Johnstone is re-" HPOS="12" VPOS="124" WIDTH="667" HEIGHT="30"/>
+          </TextLine>
+          <TextLine ID="gt_line_6" TAGREFS="LT1" BASELINE="15 176 473 176" HPOS="15" VPOS="153" WIDTH="458" HEIGHT="29">
+            <Shape><Polygon POINTS="15 153 473 153 473 182 15 182"/></Shape>
+            <String CONTENT="ported to have gone to Greensboro'." HPOS="15" VPOS="153" WIDTH="458" HEIGHT="29"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>
