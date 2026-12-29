@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tegenstrijdige lezingen, witness TL</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Text as Data, University of Antwerp, 2026.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><title level="j">The Leader (Melbourne)</title>, <date when="1865-07-01">1865-07-01</date>.</bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="692" lry="247" xml:id="TL_1">
+      <graphic url="TL_1.jpg"/>
+      <zone points="183,10 517,10 517,37 183,37" xml:id="z_1_gt_line_1"/>
+      <zone points="58,52 640,52 640,84 58,84" xml:id="z_1_gt_line_2"/>
+      <zone points="267,94 651,94 651,124 267,124" xml:id="z_1_gt_line_3"/>
+      <zone points="42,123 682,123 682,154 42,154" xml:id="z_1_gt_line_4"/>
+      <zone points="13,154 392,154 392,183 13,183" xml:id="z_1_gt_line_5"/>
+      <zone points="42,183 680,183 680,214 42,214" xml:id="z_1_gt_line_6"/>
+      <zone points="14,213 512,213 512,240 14,240" xml:id="z_1_gt_line_7"/>
+    </surface>
+    <surface ulx="0" uly="0" lrx="692" lry="124" xml:id="TL_2">
+      <graphic url="TL_2.jpg"/>
+      <zone points="42,1 687,1 687,32 42,32" xml:id="z_2_gt_line_1"/>
+      <zone points="11,31 685,31 685,62 11,62" xml:id="z_2_gt_line_2"/>
+      <zone points="12,60 685,60 685,92 12,92" xml:id="z_2_gt_line_3"/>
+      <zone points="10,92 194,92 194,122 10,122" xml:id="z_2_gt_line_4"/>
+    </surface>
+    <surface ulx="0" uly="0" lrx="688" lry="185" xml:id="TL_3">
+      <graphic url="TL_3.jpg"/>
+      <zone points="254,3 648,3 648,34 254,34" xml:id="z_3_gt_line_1"/>
+      <zone points="40,34 679,34 679,63 40,63" xml:id="z_3_gt_line_2"/>
+      <zone points="14,63 679,63 679,93 14,93" xml:id="z_3_gt_line_3"/>
+      <zone points="14,94 679,94 679,124 14,124" xml:id="z_3_gt_line_4"/>
+      <zone points="12,124 679,124 679,154 12,154" xml:id="z_3_gt_line_5"/>
+      <zone points="15,153 473,153 473,182 15,182" xml:id="z_3_gt_line_6"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="en">
+    <body>
+      <pb n="1" facs="#TL_1"/>
+      <p>
+<lb n="1" facs="#z_1_gt_line_1"/>ANOTHER ACCOUNT.
+<lb n="2" facs="#z_1_gt_line_2"/>(By Telegram through Mr Reuter's Office.)
+<lb n="3" facs="#z_1_gt_line_3"/>New York, 15th April, 9 a.m.
+<lb n="4" facs="#z_1_gt_line_4"/>President Lincoln was shot by an assassin last
+<lb n="5" facs="#z_1_gt_line_5"/>night, and died this morning.
+<lb n="6" facs="#z_1_gt_line_6"/>An attempt was likewise made to assassinate Mr
+<lb n="7" facs="#z_1_gt_line_7"/>Seward, and he is not expected to live.
+<pb n="2" facs="#TL_2"/>
+<lb n="8" facs="#z_2_gt_line_1"/>Business is almost entirely suspended on account
+<lb n="9" facs="#z_2_gt_line_2"/>of Lincoln's assassination. The stock and gold
+<lb n="10" facs="#z_2_gt_line_3"/>boards will not meet to-day. Gold is selling in the
+<lb n="11" facs="#z_2_gt_line_4"/>street at 151½.
+<pb n="3" facs="#TL_3"/>
+<lb n="12" facs="#z_3_gt_line_1"/>New York, 15th April (Noon).
+<lb n="13" facs="#z_3_gt_line_2"/>General Sherman moved in three columns from
+<lb n="14" facs="#z_3_gt_line_3"/>Goldsboro', on the 9th inst. Johnstone evacuated
+<lb n="15" facs="#z_3_gt_line_4"/>Raleigh and moved west of the town, leaving it in
+<lb n="16" facs="#z_3_gt_line_5"/>possession of Hampton's cavalry. Johnstone is re-
+<lb n="17" facs="#z_3_gt_line_6"/>ported to have gone to Greensboro'.
+</p>
+    </body>
+  </text>
+</TEI>

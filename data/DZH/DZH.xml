@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tegenstrijdige lezingen, witness DZH</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Text as Data, University of Antwerp, 2026.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><title level="j">Dagblad van Zuidholland en 's Gravenhage</title>, <date when="1865-04-27">1865-04-27</date>.</bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="491" lry="486" xml:id="DZH_1">
+      <graphic url="DZH_1.jpg"/>
+      <zone points="27,2 491,2 491,28 27,28" xml:id="z_1_gt_line_1"/>
+      <zone points="7,29 491,29 491,56 7,56" xml:id="z_1_gt_line_2"/>
+      <zone points="6,56 491,56 491,82 6,82" xml:id="z_1_gt_line_3"/>
+      <zone points="6,81 491,81 491,108 6,108" xml:id="z_1_gt_line_4"/>
+      <zone points="5,106 491,106 491,134 5,134" xml:id="z_1_gt_line_5"/>
+      <zone points="5,132 185,132 185,160 5,160" xml:id="z_1_gt_line_6"/>
+      <zone points="32,161 488,161 488,189 32,189" xml:id="z_1_gt_line_7"/>
+      <zone points="6,188 491,188 491,215 6,215" xml:id="z_1_gt_line_8"/>
+      <zone points="6,214 491,214 491,241 6,241" xml:id="z_1_gt_line_9"/>
+      <zone points="6,241 491,241 491,269 6,269" xml:id="z_1_gt_line_10"/>
+      <zone points="6,269 180,269 180,294 6,294" xml:id="z_1_gt_line_11"/>
+      <zone points="33,294 488,294 488,322 33,322" xml:id="z_1_gt_line_12"/>
+      <zone points="6,321 488,321 488,348 6,348" xml:id="z_1_gt_line_13"/>
+      <zone points="7,348 111,348 111,374 7,374" xml:id="z_1_gt_line_14"/>
+      <zone points="32,373 486,373 486,400 32,400" xml:id="z_1_gt_line_15"/>
+      <zone points="7,400 319,400 319,427 7,427" xml:id="z_1_gt_line_16"/>
+      <zone points="34,425 488,425 488,452 34,452" xml:id="z_1_gt_line_17"/>
+      <zone points="8,453 299,453 299,480 8,480" xml:id="z_1_gt_line_18"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="nl">
+    <body>
+      <pb n="1" facs="#DZH_1"/>
+      <p>
+<lb n="1" facs="#z_1_gt_line_1"/>*NEW-YORK, 15 April. De President der
+<lb n="2" facs="#z_1_gt_line_2"/>Noordelijke Staten, de heer ABRAHAM
+<lb n="3" facs="#z_1_gt_line_3"/>LINCOLN, werd gister avond door een
+<lb n="4" facs="#z_1_gt_line_4"/>moordenaar in den Schouwburg te Was-
+<lb n="5" facs="#z_1_gt_line_5"/>hington doodelijk getroffen. Heden ochtend
+<lb n="6" facs="#z_1_gt_line_6"/>is hij overleden.
+<lb n="7" facs="#z_1_gt_line_7"/>In denzelfden avond is een aanslag ge-
+<lb n="8" facs="#z_1_gt_line_8"/>pleegd op het leven van den Minister van
+<lb n="9" facs="#z_1_gt_line_9"/>Buitenlandsche Zaken Seward, die mede
+<lb n="10" facs="#z_1_gt_line_10"/>dermate is getroffen, dat men aan zijn be-
+<lb n="11" facs="#z_1_gt_line_11"/>houd wanhoopt.
+<lb n="12" facs="#z_1_gt_line_12"/>Generaal Sherman, der Noordelijken, rukt
+<lb n="13" facs="#z_1_gt_line_13"/>voorwaarts. De ontruiming van Raleigh wordt
+<lb n="14" facs="#z_1_gt_line_14"/>bevestigd.
+<lb n="15" facs="#z_1_gt_line_15"/>Het Goud staat 51½ pCt. agio, zijnde 5 pCt.
+<lb n="16" facs="#z_1_gt_line_16"/>hooger dan den 13den dezer.
+<lb n="17" facs="#z_1_gt_line_17"/>De Beurs is wegens den dood van den
+<lb n="18" facs="#z_1_gt_line_18"/>President Lincoln gesloten.
+</p>
+    </body>
+  </text>
+</TEI>

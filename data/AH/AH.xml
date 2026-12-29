@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tegenstrijdige lezingen, witness AH</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Text as Data, University of Antwerp, 2026.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><title level="j">Algemeen Handelsblad</title>, <date when="1865-04-27">1865-04-27</date>.</bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="651" lry="328" xml:id="AH_1">
+      <graphic url="AH_1.jpg"/>
+      <zone points="80,11 575,11 575,52 80,52" xml:id="z_1_gt_line_1"/>
+      <zone points="202,53 457,53 457,78 202,78" xml:id="z_1_gt_line_2"/>
+      <zone points="27,93 648,93 648,117 27,117" xml:id="z_1_gt_line_3"/>
+      <zone points="10,116 648,116 648,139 10,139" xml:id="z_1_gt_line_4"/>
+      <zone points="10,138 648,138 648,160 10,160" xml:id="z_1_gt_line_5"/>
+      <zone points="10,158 648,158 648,181 10,181" xml:id="z_1_gt_line_6"/>
+      <zone points="9,180 648,180 648,203 9,203" xml:id="z_1_gt_line_7"/>
+      <zone points="9,201 648,201 648,223 9,223" xml:id="z_1_gt_line_8"/>
+      <zone points="9,222 648,222 648,245 9,245" xml:id="z_1_gt_line_9"/>
+      <zone points="9,243 648,243 648,265 9,265" xml:id="z_1_gt_line_10"/>
+      <zone points="9,264 648,264 648,287 9,287" xml:id="z_1_gt_line_11"/>
+      <zone points="7,285 648,285 648,308 7,308" xml:id="z_1_gt_line_12"/>
+      <zone points="9,305 246,305 246,326 9,326" xml:id="z_1_gt_line_13"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="nl">
+    <body>
+      <pb n="1" facs="#AH_1"/>
+      <p>
+<lb n="1" facs="#z_1_gt_line_1"/>TELEGRAMMEN.
+<lb n="2" facs="#z_1_gt_line_2"/>(REUTER'S OFFICE.)
+<lb n="3" facs="#z_1_gt_line_3"/>LONDEN, 26 April. Uit New-York wordt dd. 15 jl. het volgende
+<lb n="4" facs="#z_1_gt_line_4"/>gemeld. Gisteren avond is een aanslag op het leven van den president
+<lb n="5" facs="#z_1_gt_line_5"/>Lincoln gepleegd, tijdens hij de voorstelling in den schouwburg te
+<lb n="6" facs="#z_1_gt_line_6"/>Washington bijwoonde. Door een pistoolschot gewond is hij heden ochtend
+<lb n="7" facs="#z_1_gt_line_7"/>aan de gevolgen daarvan bezweken. In denzelfden avond is eene poging
+<lb n="8" facs="#z_1_gt_line_8"/>gedaan om den Heer Seward, minister van buitenl. zaken van het leven
+<lb n="9" facs="#z_1_gt_line_9"/>te berooven; ook hij is zoo gevaarlijk gekwetst, dat aan zijn behoud
+<lb n="10" facs="#z_1_gt_line_10"/>wordt gewanhoopt. De generaal Sherman rukt steeds voorwaarts. Het
+<lb n="11" facs="#z_1_gt_line_11"/>gerucht dat Raleigh was ontruimd heeft zich ten volle bevestigd. Goud
+<lb n="12" facs="#z_1_gt_line_12"/>agio 51½. De beurs is allerwege gesloten, uithoofde van het overlijden
+<lb n="13" facs="#z_1_gt_line_13"/>van den president Lincoln.
+</p>
+    </body>
+  </text>
+</TEI>

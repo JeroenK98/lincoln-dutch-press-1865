@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tegenstrijdige lezingen, witness NRC</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Text as Data, University of Antwerp, 2026.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><title level="j">Nieuwe Rotterdamsche Courant</title>, <date when="1865-04-27">1865-04-27</date>.</bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="491" lry="279" xml:id="NRC_1">
+      <graphic url="NRC_1.jpg"/>
+      <zone points="91,5 424,5 424,58 91,58" xml:id="z_1_gt_line_1"/>
+      <zone points="8,62 487,62 487,87 8,87" xml:id="z_1_gt_line_2"/>
+      <zone points="4,87 487,87 487,109 4,109" xml:id="z_1_gt_line_3"/>
+      <zone points="3,109 487,109 487,130 3,130" xml:id="z_1_gt_line_4"/>
+      <zone points="3,130 60,130 60,150 3,150" xml:id="z_1_gt_line_5"/>
+      <zone points="21,151 487,151 487,171 21,171" xml:id="z_1_gt_line_6"/>
+      <zone points="5,172 487,172 487,193 5,193" xml:id="z_1_gt_line_7"/>
+      <zone points="5,193 488,193 488,213 5,213" xml:id="z_1_gt_line_8"/>
+      <zone points="6,214 340,214 340,235 6,235" xml:id="z_1_gt_line_9"/>
+      <zone points="22,236 143,236 143,256 22,256" xml:id="z_1_gt_line_10"/>
+      <zone points="22,256 448,256 448,277 22,277" xml:id="z_1_gt_line_11"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="nl">
+    <body>
+      <pb n="1" facs="#NRC_1"/>
+      <p>
+<lb n="1" facs="#z_1_gt_line_1"/>Per Telegraaf.
+<lb n="2" facs="#z_1_gt_line_2"/>New-York, 15 April. Gisteren avond is de president
+<lb n="3" facs="#z_1_gt_line_3"/>Lincoln in den schouwburg te Washington door een pistoolschot
+<lb n="4" facs="#z_1_gt_line_4"/>getroffen geworden; hij is heden ochtend aan de gevolgen over-
+<lb n="5" facs="#z_1_gt_line_5"/>leden.
+<lb n="6" facs="#z_1_gt_line_6"/>Denzelfden avond is een aanslag beproefd op het leven van
+<lb n="7" facs="#z_1_gt_line_7"/>den minister van buitenlandsche zaken, den heer Seward.
+<lb n="8" facs="#z_1_gt_line_8"/>Men gelooft niet, dat hij het overleven zal. Sherman rukt voort.
+<lb n="9" facs="#z_1_gt_line_9"/>De ontruiming van Raleigh wordt bevestigd.
+<lb n="10" facs="#z_1_gt_line_10"/>Goud agio 51½.
+<lb n="11" facs="#z_1_gt_line_11"/>Wegens den dood van Lincoln zijn de beurzen gesloten.
+</p>
+    </body>
+  </text>
+</TEI>

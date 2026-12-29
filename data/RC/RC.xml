@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tegenstrijdige lezingen, witness RC</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Text as Data, University of Antwerp, 2026.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><title level="j">Rotterdamsche Courant</title>, <date when="1865-04-27">1865-04-27</date>.</bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <refsDecl>
+        <!-- The numbering of <s n>. The same number means the same piece of news in every witness. -->
+        <p>Numbers on s are content units: a letter for the module and a number within it. A sentence that holds two units is split. Each number is used once per file; a unit the paper leaves out has no s.</p>
+        <p>Module a (flash): a1 frame, a2 shooting, a3 death, a4a attack on Seward, a4b Seward's prospects, a5 Sherman, a6 Raleigh, a7 exchanges, a8 gold.</p>
+        <p>Module b (Stanton, 1.30 a.m.): b1 shooting, b2 escape, b3 state of the President, b4 attack on Seward, b5 attack on Frederick Seward.</p>
+        <p>Module c (Stanton to Adams): c1 the assassin's words, c2 time of death.</p>
+        <p>Module d (aftermath): d1 Booth, d2 death of Frederick Seward, d3 Johnson sworn in.</p>
+        <p>x1, x2, and so on: the paper's own words, without a source in the telegrams.</p>
+      </refsDecl>
+      <classDecl>
+        <!-- The contradictions followed through the edition. Same list in every file. -->
+        <taxonomy>
+          <category xml:id="time-shooting"><catDesc>Time of the shooting</catDesc></category>
+          <category xml:id="time-death"><catDesc>Time of death</catDesc></category>
+          <category xml:id="dying-dead"><catDesc>Dying or dead</catDesc></category>
+          <category xml:id="entry"><catDesc>How the assassin got in</catDesc></category>
+          <category xml:id="seward-wounds"><catDesc>Seward's wounds</catDesc></category>
+          <category xml:id="fred-weapon"><catDesc>Weapon used on Frederick Seward</catDesc></category>
+          <category xml:id="fred-fate"><catDesc>Fate of Frederick Seward</catDesc></category>
+          <category xml:id="booth"><catDesc>Booth: arrested or at large</catDesc></category>
+          <category xml:id="gold"><catDesc>Price of gold</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="502" lry="377" xml:id="RC_1">
+      <graphic url="RC_1.jpg"/>
+      <zone points="33,4 455,4 455,54 33,54" xml:id="z_1_gt_line_1"/>
+      <zone points="123,55 365,55 365,78 123,78" xml:id="z_1_gt_line_2"/>
+      <zone points="117,77 369,77 369,98 117,98" xml:id="z_1_gt_line_3"/>
+      <zone points="29,96 481,96 481,119 29,119" xml:id="z_1_gt_line_4"/>
+      <zone points="3,121 485,121 485,145 3,145" xml:id="z_1_gt_line_5"/>
+      <zone points="4,147 486,147 486,171 4,171" xml:id="z_1_gt_line_6"/>
+      <zone points="3,173 484,173 484,197 3,197" xml:id="z_1_gt_line_7"/>
+      <zone points="5,199 484,199 484,223 5,223" xml:id="z_1_gt_line_8"/>
+      <zone points="3,225 249,225 249,249 3,249" xml:id="z_1_gt_line_9"/>
+      <zone points="24,251 482,251 482,273 24,273" xml:id="z_1_gt_line_10"/>
+      <zone points="3,277 338,277 338,301 3,301" xml:id="z_1_gt_line_11"/>
+      <zone points="24,303 484,303 484,327 24,327" xml:id="z_1_gt_line_12"/>
+      <zone points="3,329 159,329 159,353 3,353" xml:id="z_1_gt_line_13"/>
+      <zone points="24,355 161,355 161,377 24,377" xml:id="z_1_gt_line_14"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="nl">
+    <body>
+      <pb n="1" facs="#RC_1"/>
+      <head>
+      <lb n="1" facs="#z_1_gt_line_1"/>Per Telegraaf.
+      <lb n="2" facs="#z_1_gt_line_2"/>(Reuter's Office.)
+      <s n="a1"><lb n="3" facs="#z_1_gt_line_3"/><placeName>New-York</placeName> <date when="1865-04-15">15 April</date>.</s>
+      </head>
+      <p>
+<s n='a2'><lb n="4" facs="#z_1_gt_line_4"/>President <persName>Lincoln</persName> is gisteren avond in den
+<lb n="5" facs="#z_1_gt_line_5"/>schouwburg te <placeName>Washington</placeName> door een moordenaar
+<lb n="6" facs="#z_1_gt_line_6"/>door een schot getroffen</s> <s n='a3'>en <seg ana="#dying-dead">heden morgen overleden</seg>.</s>
+<s n='a4a'><lb n="7" facs="#z_1_gt_line_7"/>Dien zelfden avond is een aanslag op het leven
+<lb n="8" facs="#z_1_gt_line_8"/>van den heer <persName>Seward</persName> gedaan,</s> <s n='a4b'>en men vreesde dat
+<lb n="9" facs="#z_1_gt_line_9"/>hij het niet overleven zou.</s>
+</p>
+      <p>
+<s n='a5'><lb n="10" facs="#z_1_gt_line_10"/>Generaal <persName>Sherman</persName> rukt voorwaarts.</s> <s n='a6'>De ont<pc>-</pc>
+<lb n="11" break='no' facs="#z_1_gt_line_11"/>ruiming van <placeName>Raleigh</placeName> bevestigt zich.</s>
+</p>
+      <p>
+<s n='a7'><lb n="12" facs="#z_1_gt_line_12"/>De beurzen zijn wegens den dood van den heer
+<lb n="13" facs="#z_1_gt_line_13"/><persName>Lincoln</persName> gesloten.</s>
+</p>
+      <p>
+<s n='a8'><lb n="14" facs="#z_1_gt_line_14"/>Goud-agio <seg ana="#gold">51½</seg>.</s>
+</p>
+    </body>
+  </text>
+</TEI>

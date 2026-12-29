@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tegenstrijdige lezingen, witness SC1</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Text as Data, University of Antwerp, 2026.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl><title level="j">Nederlandsche Staatscourant</title>, <date when="1865-04-27">1865-04-27</date>.</bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface ulx="0" uly="0" lrx="988" lry="294" xml:id="SC1_1">
+      <graphic url="SC1_1.jpg"/>
+      <zone points="43,3 980,3 980,36 43,36" xml:id="z_1_gt_line_1"/>
+      <zone points="13,35 980,35 980,68 13,68" xml:id="z_1_gt_line_2"/>
+      <zone points="13,66 980,66 980,99 13,99" xml:id="z_1_gt_line_3"/>
+      <zone points="13,98 980,98 980,131 13,131" xml:id="z_1_gt_line_4"/>
+      <zone points="14,130 376,130 376,162 14,162" xml:id="z_1_gt_line_5"/>
+      <zone points="43,160 980,160 980,194 43,194" xml:id="z_1_gt_line_6"/>
+      <zone points="12,192 350,192 350,225 12,225" xml:id="z_1_gt_line_7"/>
+      <zone points="42,223 981,223 981,256 42,256" xml:id="z_1_gt_line_8"/>
+      <zone points="11,257 238,257 238,290 11,290" xml:id="z_1_gt_line_9"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="nl">
+    <body>
+      <pb n="1" facs="#SC1_1"/>
+      <p>
+<lb n="1" facs="#z_1_gt_line_1"/>New York, 15 April. Gisteren avond is in den schouwburg te
+<lb n="2" facs="#z_1_gt_line_2"/>Washington een pistoolschot op den President Lincoln gelost, die heden
+<lb n="3" facs="#z_1_gt_line_3"/>morgen aan de bekomen wonde overleden is. Bijna gelijktijdig is een
+<lb n="4" facs="#z_1_gt_line_4"/>aanslag op het leven van den heer Seward gedaan, wiens toestand als
+<lb n="5" facs="#z_1_gt_line_5"/>hopeloos beschouwd wordt.
+<lb n="6" facs="#z_1_gt_line_6"/>Sherman rukt steeds voort. Het berigt van de ontruiming van
+<lb n="7" facs="#z_1_gt_line_7"/>Raleigh wordt bevestigd.
+<lb n="8" facs="#z_1_gt_line_8"/>Goud-agio 51½. De beurs is wegens den dood van den President
+<lb n="9" facs="#z_1_gt_line_9"/>Lincoln gesloten.
+</p>
+    </body>
+  </text>
+</TEI>
