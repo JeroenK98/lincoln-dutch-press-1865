@@ -13,6 +13,31 @@
         <bibl><title level="j">Nederlandsche Staatscourant</title>, <date when="1865-04-27">1865-04-27</date>.</bibl>
       </sourceDesc>
     </fileDesc>
+      <encodingDesc>
+      <refsDecl>
+        <!-- The numbering of <s n>. The same number means the same piece of news in every witness. -->
+        <p>Numbers on s are content units: a letter for the module and a number within it. A sentence that holds two units is split. Each number is used once per file; a unit the paper leaves out has no s.</p>
+        <p>Module a (flash): a1 frame, a2 shooting, a3 death, a4a attack on Seward, a4b Seward's prospects, a5 Sherman, a6 Raleigh, a7 exchanges, a8 gold.</p>
+        <p>Module b (Stanton, 1.30 a.m.): b1 shooting, b2 escape, b3 state of the President, b4 attack on Seward, b5 attack on Frederick Seward.</p>
+        <p>Module c (Stanton to Adams): c1 the assassin's words, c2 time of death.</p>
+        <p>Module d (aftermath): d1 Booth, d2 death of Frederick Seward, d3 Johnson sworn in.</p>
+        <p>x1, x2, and so on: the paper's own words, without a source in the telegrams.</p>
+      </refsDecl>
+      <classDecl>
+        <!-- The contradictions followed through the edition. Same list in every file. -->
+        <taxonomy>
+          <category xml:id="time-shooting"><catDesc>Time of the shooting</catDesc></category>
+          <category xml:id="time-death"><catDesc>Time of death</catDesc></category>
+          <category xml:id="dying-dead"><catDesc>Dying or dead</catDesc></category>
+          <category xml:id="entry"><catDesc>How the assassin got in</catDesc></category>
+          <category xml:id="seward-wounds"><catDesc>Seward's wounds</catDesc></category>
+          <category xml:id="fred-weapon"><catDesc>Weapon used on Frederick Seward</catDesc></category>
+          <category xml:id="fred-fate"><catDesc>Fate of Frederick Seward</catDesc></category>
+          <category xml:id="booth"><catDesc>Booth: arrested or at large</catDesc></category>
+          <category xml:id="gold"><catDesc>Price of gold</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
   </teiHeader>
   <facsimile>
     <surface ulx="0" uly="0" lrx="988" lry="294" xml:id="SC1_1">
@@ -32,15 +57,17 @@
     <body>
       <pb n="1" facs="#SC1_1"/>
       <p>
-<lb n="1" facs="#z_1_gt_line_1"/>New York, 15 April. Gisteren avond is in den schouwburg te
-<lb n="2" facs="#z_1_gt_line_2"/>Washington een pistoolschot op den President Lincoln gelost, die heden
-<lb n="3" facs="#z_1_gt_line_3"/>morgen aan de bekomen wonde overleden is. Bijna gelijktijdig is een
-<lb n="4" facs="#z_1_gt_line_4"/>aanslag op het leven van den heer Seward gedaan, wiens toestand als
-<lb n="5" facs="#z_1_gt_line_5"/>hopeloos beschouwd wordt.
-<lb n="6" facs="#z_1_gt_line_6"/>Sherman rukt steeds voort. Het berigt van de ontruiming van
-<lb n="7" facs="#z_1_gt_line_7"/>Raleigh wordt bevestigd.
-<lb n="8" facs="#z_1_gt_line_8"/>Goud-agio 51½. De beurs is wegens den dood van den President
-<lb n="9" facs="#z_1_gt_line_9"/>Lincoln gesloten.
+<s n='a1'><lb n="1" facs="#z_1_gt_line_1"/><placeName><hi rend="smallcaps">New York</hi></placeName>, <date when="1865-04-15">15 April</date>.</s> <s n='a2'>Gisteren avond is in den schouwburg te
+<lb n="2" facs="#z_1_gt_line_2"/><placeName>Washington</placeName> een pistoolschot op den President <persName>Lincoln</persName> gelost,</s> <s n='a3'>die <seg ana="#dying-dead">heden
+<lb n="3" facs="#z_1_gt_line_3"/>morgen aan de bekomen wonde overleden</seg> is.</s> <s n='a4a'>Bijna gelijktijdig is een
+<lb n="4" facs="#z_1_gt_line_4"/>aanslag op het leven van den heer <persName>Seward</persName> gedaan,</s> <s n='a4b'>wiens toestand als
+<lb n="5" facs="#z_1_gt_line_5"/>hopeloos beschouwd wordt.</s></p>
+<p>
+<s n='a5'><lb n="6" facs="#z_1_gt_line_6"/><persName>Sherman</persName> rukt steeds voort.</s> <s n='a6'>Het berigt van de ontruiming van
+<lb n="7" facs="#z_1_gt_line_7"/><placeName>Raleigh</placeName> wordt bevestigd.</s></p>
+<p>
+<s n='a8'><lb n="8" facs="#z_1_gt_line_8"/>Goud-agio <seg ana="#gold">51½</seg>.</s> <s n='a7'>De beurs is wegens den dood van den President
+<lb n="9" facs="#z_1_gt_line_9"/><persName>Lincoln</persName> gesloten.</s>
 </p>
     </body>
   </text>

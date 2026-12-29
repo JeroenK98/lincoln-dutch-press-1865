@@ -13,6 +13,31 @@
         <bibl><title level="j">Algemeen Handelsblad</title>, <date when="1865-04-27">1865-04-27</date>.</bibl>
       </sourceDesc>
     </fileDesc>
+<encodingDesc>
+      <refsDecl>
+        <!-- The numbering of <s n>. The same number means the same piece of news in every witness. -->
+        <p>Numbers on s are content units: a letter for the module and a number within it. A sentence that holds two units is split. Each number is used once per file; a unit the paper leaves out has no s.</p>
+        <p>Module a (flash): a1 frame, a2 shooting, a3 death, a4a attack on Seward, a4b Seward's prospects, a5 Sherman, a6 Raleigh, a7 exchanges, a8 gold.</p>
+        <p>Module b (Stanton, 1.30 a.m.): b1 shooting, b2 escape, b3 state of the President, b4 attack on Seward, b5 attack on Frederick Seward.</p>
+        <p>Module c (Stanton to Adams): c1 the assassin's words, c2 time of death.</p>
+        <p>Module d (aftermath): d1 Booth, d2 death of Frederick Seward, d3 Johnson sworn in.</p>
+        <p>x1, x2, and so on: the paper's own words, without a source in the telegrams.</p>
+      </refsDecl>
+      <classDecl>
+        <!-- The contradictions followed through the edition. Same list in every file. -->
+        <taxonomy>
+          <category xml:id="time-shooting"><catDesc>Time of the shooting</catDesc></category>
+          <category xml:id="time-death"><catDesc>Time of death</catDesc></category>
+          <category xml:id="dying-dead"><catDesc>Dying or dead</catDesc></category>
+          <category xml:id="entry"><catDesc>How the assassin got in</catDesc></category>
+          <category xml:id="seward-wounds"><catDesc>Seward's wounds</catDesc></category>
+          <category xml:id="fred-weapon"><catDesc>Weapon used on Frederick Seward</catDesc></category>
+          <category xml:id="fred-fate"><catDesc>Fate of Frederick Seward</catDesc></category>
+          <category xml:id="booth"><catDesc>Booth: arrested or at large</catDesc></category>
+          <category xml:id="gold"><catDesc>Price of gold</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
   </teiHeader>
   <facsimile>
     <surface ulx="0" uly="0" lrx="651" lry="328" xml:id="AH_1">
@@ -35,20 +60,21 @@
   <text xml:lang="nl">
     <body>
       <pb n="1" facs="#AH_1"/>
-      <p>
+      <head>
 <lb n="1" facs="#z_1_gt_line_1"/>TELEGRAMMEN.
-<lb n="2" facs="#z_1_gt_line_2"/>(REUTER'S OFFICE.)
-<lb n="3" facs="#z_1_gt_line_3"/>LONDEN, 26 April. Uit New-York wordt dd. 15 jl. het volgende
-<lb n="4" facs="#z_1_gt_line_4"/>gemeld. Gisteren avond is een aanslag op het leven van den president
-<lb n="5" facs="#z_1_gt_line_5"/>Lincoln gepleegd, tijdens hij de voorstelling in den schouwburg te
-<lb n="6" facs="#z_1_gt_line_6"/>Washington bijwoonde. Door een pistoolschot gewond is hij heden ochtend
-<lb n="7" facs="#z_1_gt_line_7"/>aan de gevolgen daarvan bezweken. In denzelfden avond is eene poging
-<lb n="8" facs="#z_1_gt_line_8"/>gedaan om den Heer Seward, minister van buitenl. zaken van het leven
-<lb n="9" facs="#z_1_gt_line_9"/>te berooven; ook hij is zoo gevaarlijk gekwetst, dat aan zijn behoud
-<lb n="10" facs="#z_1_gt_line_10"/>wordt gewanhoopt. De generaal Sherman rukt steeds voorwaarts. Het
-<lb n="11" facs="#z_1_gt_line_11"/>gerucht dat Raleigh was ontruimd heeft zich ten volle bevestigd. Goud
-<lb n="12" facs="#z_1_gt_line_12"/>agio 51½. De beurs is allerwege gesloten, uithoofde van het overlijden
-<lb n="13" facs="#z_1_gt_line_13"/>van den president Lincoln.
+<lb n="2" facs="#z_1_gt_line_2"/>(REUTER'S OFFICE.)</head>
+      <p>
+<s n="a1"><lb n="3" facs="#z_1_gt_line_3"/><placeName>LONDEN</placeName>, <date when="1865-04-26">26 April</date>. Uit <placeName>New-York</placeName> wordt <choice><abbr>dd.</abbr><expan>de dato</expan></choice> <date when="1865-04-15">15 <choice><abbr>jl.</abbr><expan>jongstleden</expan></choice></date> het volgende
+<lb n="4" facs="#z_1_gt_line_4"/>gemeld.</s> <s n="a2">Gisteren avond is een aanslag op het leven van den president
+<lb n="5" facs="#z_1_gt_line_5"/><persName>Lincoln</persName> gepleegd, tijdens hij de voorstelling in den schouwburg te
+<lb n="6" facs="#z_1_gt_line_6"/><placeName>Washington</placeName> bijwoonde. Door een pistoolschot gewond</s> <s n="a3">is hij <seg ana="#dying-dead">heden ochtend
+<lb n="7" facs="#z_1_gt_line_7"/>aan de gevolgen daarvan bezweken</seg>.</s> <s n="a4a">In denzelfden avond is eene poging
+<lb n="8" facs="#z_1_gt_line_8"/>gedaan om den Heer <persName>Seward</persName>, minister van <choice><abbr>buitenl.</abbr><expan>buitenlandsche</expan></choice> zaken van het leven
+<lb n="9" facs="#z_1_gt_line_9"/>te berooven;</s> <s n="a4b">ook hij is zoo gevaarlijk gekwetst, dat aan zijn behoud
+<lb n="10" facs="#z_1_gt_line_10"/>wordt gewanhoopt.</s> <s n="a5">De generaal <persName>Sherman</persName> rukt steeds voorwaarts.</s> <s n="a6">Het
+<lb n="11" facs="#z_1_gt_line_11"/>gerucht dat <placeName>Raleigh</placeName> was ontruimd heeft zich ten volle bevestigd.</s> <s n="a8">Goud
+<lb n="12" facs="#z_1_gt_line_12"/>agio <seg ana="#gold">51½</seg>.</s> <s n="a7">De beurs is allerwege gesloten, uithoofde van het overlijden
+<lb n="13" facs="#z_1_gt_line_13"/>van den president <persName>Lincoln</persName>.</s>
 </p>
     </body>
   </text>
