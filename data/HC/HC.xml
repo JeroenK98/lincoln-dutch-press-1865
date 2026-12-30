@@ -13,6 +13,31 @@
         <bibl><title level="j">Opregte Haarlemsche Courant</title>, <date when="1865-04-29">1865-04-29</date>.</bibl>
       </sourceDesc>
     </fileDesc>
+    <encodingDesc>
+      <refsDecl>
+        <!-- The numbering of <s n>. The same number means the same piece of news in every witness. -->
+        <p>Numbers on s are content units: a letter for the module and a number within it. A sentence that holds two units is split. Each number is used once per file; a unit the paper leaves out has no s. All units are listed in data/units.tsv.</p>
+        <p>Module a: the flash telegram. Module b: the detailed account of the attacks, whatever its English source. Module c: Stanton's letter to Adams. Module d: the aftermath. Module w: news of the war.</p>
+        <p>x1, x2, and so on: the paper's own words, without a source in the telegrams. An x number stands for one passage in the whole edition.</p>
+      </refsDecl>
+      <classDecl>
+        <!-- The contradictions followed through the edition. Same list in every file. -->
+        <taxonomy>
+          <category xml:id="time-shooting"><catDesc>Time of the shooting</catDesc></category>
+          <category xml:id="time-death"><catDesc>Time of death</catDesc></category>
+          <category xml:id="dying-dead"><catDesc>Dying or dead</catDesc></category>
+          <category xml:id="entry"><catDesc>How the assassin got in</catDesc></category>
+          <category xml:id="seward-wounds"><catDesc>Seward's wounds</catDesc></category>
+          <category xml:id="fred-weapon"><catDesc>Weapon used on Frederick Seward</catDesc></category>
+          <category xml:id="fred-fate"><catDesc>Fate of Frederick Seward</catDesc></category>
+          <category xml:id="booth"><catDesc>Booth: arrested or at large</catDesc></category>
+          <category xml:id="gold"><catDesc>Price of gold</catDesc></category>
+          <category xml:id="grant-absence"><catDesc>Why Grant was not in the theatre</catDesc></category>
+          <category xml:id="second-assassin"><catDesc>Who attacked Seward</catDesc></category>
+          <category xml:id="assassin-words"><catDesc>What the assassin shouted</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
   </teiHeader>
   <facsimile>
     <surface ulx="0" uly="0" lrx="659" lry="1240" xml:id="HC_1">

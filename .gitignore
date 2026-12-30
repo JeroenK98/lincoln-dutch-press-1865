@@ -2,3 +2,7 @@
 __pycache__/
 Scans/Flash/*.png
 
+# draft of the edition: local only until it is finished
+edition/
+assets/
+build_edition.py

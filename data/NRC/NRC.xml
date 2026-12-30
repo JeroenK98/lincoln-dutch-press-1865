@@ -16,12 +16,9 @@
     <encodingDesc>
       <refsDecl>
         <!-- The numbering of <s n>. The same number means the same piece of news in every witness. -->
-        <p>Numbers on s are content units: a letter for the module and a number within it. A sentence that holds two units is split. Each number is used once per file; a unit the paper leaves out has no s.</p>
-        <p>Module a (flash): a1 frame, a2 shooting, a3 death, a4a attack on Seward, a4b Seward's prospects, a5 Sherman, a6 Raleigh, a7 exchanges, a8 gold.</p>
-        <p>Module b (Stanton, 1.30 a.m.): b1 shooting, b2 escape, b3 state of the President, b4 attack on Seward, b5 attack on Frederick Seward.</p>
-        <p>Module c (Stanton to Adams): c1 the assassin's words, c2 time of death.</p>
-        <p>Module d (aftermath): d1 Booth, d2 death of Frederick Seward, d3 Johnson sworn in.</p>
-        <p>x1, x2, and so on: the paper's own words, without a source in the telegrams.</p>
+        <p>Numbers on s are content units: a letter for the module and a number within it. A sentence that holds two units is split. Each number is used once per file; a unit the paper leaves out has no s. All units are listed in data/units.tsv.</p>
+        <p>Module a: the flash telegram. Module b: the detailed account of the attacks, whatever its English source. Module c: Stanton's letter to Adams. Module d: the aftermath. Module w: news of the war.</p>
+        <p>x1, x2, and so on: the paper's own words, without a source in the telegrams. An x number stands for one passage in the whole edition.</p>
       </refsDecl>
       <classDecl>
         <!-- The contradictions followed through the edition. Same list in every file. -->
@@ -35,6 +32,9 @@
           <category xml:id="fred-fate"><catDesc>Fate of Frederick Seward</catDesc></category>
           <category xml:id="booth"><catDesc>Booth: arrested or at large</catDesc></category>
           <category xml:id="gold"><catDesc>Price of gold</catDesc></category>
+          <category xml:id="grant-absence"><catDesc>Why Grant was not in the theatre</catDesc></category>
+          <category xml:id="second-assassin"><catDesc>Who attacked Seward</catDesc></category>
+          <category xml:id="assassin-words"><catDesc>What the assassin shouted</catDesc></category>
         </taxonomy>
       </classDecl>
     </encodingDesc>

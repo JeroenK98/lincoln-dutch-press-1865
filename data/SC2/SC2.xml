@@ -13,6 +13,31 @@
         <bibl><title level="j">Nederlandsche Staatscourant</title>, <date when="1865-04-29">1865-04-29</date>.</bibl>
       </sourceDesc>
     </fileDesc>
+    <encodingDesc>
+      <refsDecl>
+        <!-- The numbering of <s n>. The same number means the same piece of news in every witness. -->
+        <p>Numbers on s are content units: a letter for the module and a number within it. A sentence that holds two units is split. Each number is used once per file; a unit the paper leaves out has no s. All units are listed in data/units.tsv.</p>
+        <p>Module a: the flash telegram. Module b: the detailed account of the attacks, whatever its English source. Module c: Stanton's letter to Adams. Module d: the aftermath. Module w: news of the war.</p>
+        <p>x1, x2, and so on: the paper's own words, without a source in the telegrams. An x number stands for one passage in the whole edition.</p>
+      </refsDecl>
+      <classDecl>
+        <!-- The contradictions followed through the edition. Same list in every file. -->
+        <taxonomy>
+          <category xml:id="time-shooting"><catDesc>Time of the shooting</catDesc></category>
+          <category xml:id="time-death"><catDesc>Time of death</catDesc></category>
+          <category xml:id="dying-dead"><catDesc>Dying or dead</catDesc></category>
+          <category xml:id="entry"><catDesc>How the assassin got in</catDesc></category>
+          <category xml:id="seward-wounds"><catDesc>Seward's wounds</catDesc></category>
+          <category xml:id="fred-weapon"><catDesc>Weapon used on Frederick Seward</catDesc></category>
+          <category xml:id="fred-fate"><catDesc>Fate of Frederick Seward</catDesc></category>
+          <category xml:id="booth"><catDesc>Booth: arrested or at large</catDesc></category>
+          <category xml:id="gold"><catDesc>Price of gold</catDesc></category>
+          <category xml:id="grant-absence"><catDesc>Why Grant was not in the theatre</catDesc></category>
+          <category xml:id="second-assassin"><catDesc>Who attacked Seward</catDesc></category>
+          <category xml:id="assassin-words"><catDesc>What the assassin shouted</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
   </teiHeader>
   <facsimile>
     <surface ulx="0" uly="0" lrx="992" lry="1054" xml:id="SC2_1">
@@ -113,96 +138,115 @@
   <text xml:lang="nl">
     <body>
       <pb n="1" facs="#SC2_1"/>
-      <p>
-<lb n="1" facs="#z_1_eSc_line_439f360d"/>VEREENIGDE STATEN.
-<lb n="2" facs="#z_1_eSc_line_a51f2691"/>In den ochtend van den 15den dezer is te New York een officieel
-<lb n="3" facs="#z_1_eSc_line_de0e3671"/>berigt uit Washington, door den minister van oorlog per telegraaph ge-
-<lb n="4" facs="#z_1_eSc_line_f47d8025"/>zonden, ter kennis des publieks gebragt, hetwelk het volgende inhield:
-<lb n="5" facs="#z_1_eSc_line_caf1276b"/>„Gisteren avond ten half tien ure is de President Lincoln, terwijl hij
+      <head>
+<lb n="1" facs="#z_1_eSc_line_439f360d"/>VEREENIGDE STATEN.</head>
+<p>
+<s n="b1"><lb n="2" facs="#z_1_eSc_line_a51f2691"/>In den ochtend van den <date when="1865-04-15">15den</date> dezer is te <placeName>New York</placeName> een officieel
+<lb n="3" facs="#z_1_eSc_line_de0e3671"/>berigt uit <placeName>Washington</placeName>, door den minister van oorlog per telegraaph ge<pc>-</pc>
+<lb n="4" break="no" facs="#z_1_eSc_line_f47d8025"/>zonden, ter kennis des publieks gebragt, hetwelk het volgende inhield:</s>
+<s n="b2"><lb n="5" facs="#z_1_eSc_line_caf1276b"/>„Gisteren avond <seg ana="#time-shooting">ten <time when="21:30:00">half tien ure</time></seg> is de President <persName>Lincoln</persName>, terwijl hij
 <lb n="6" facs="#z_1_eSc_line_e284c6a6"/>in eene particuliere loge met zijne echtgenoot, eene andere dame en
-<lb n="7" facs="#z_1_eSc_line_1dc1eb23"/>eenen majoor eene tooneelvoorstelling bijwoonde, door eenen plotseling
-<lb n="8" facs="#z_1_eSc_line_c5da1ea0"/>in de loge getreden persoon, die hem van achteren naderde, met een
-<lb n="9" facs="#z_1_eSc_line_4152a196"/>pistoolschot getroffen.
-<lb n="10" facs="#z_1_eSc_line_e779d76b"/>„De moordenaar is vervolgens, een groot mes rondzwaaijende, op
-<lb n="11" facs="#z_1_eSc_line_a04d04ec"/>het tooneel gesprongen en achter uit den schouwburg ontsnapt. Een
+<lb n="7" facs="#z_1_eSc_line_1dc1eb23"/>eenen majoor eene tooneelvoorstelling bijwoonde, door <seg ana="#entry">eenen plotseling
+<lb n="8" facs="#z_1_eSc_line_c5da1ea0"/>in de loge getreden persoon</seg>, die hem van achteren naderde, met een
+<lb n="9" facs="#z_1_eSc_line_4152a196"/>pistoolschot getroffen.</s></p>
+<p>
+<s n="b3"><lb n="10" facs="#z_1_eSc_line_e779d76b"/>„De moordenaar is vervolgens, een groot mes rondzwaaijende, op
+<lb n="11" facs="#z_1_eSc_line_a04d04ec"/>het tooneel gesprongen</s> <s n='b5'>en achter uit den schouwburg ontsnapt.</s> <s n="b6">Een
 <lb n="12" facs="#z_1_eSc_line_ee111779"/>pistoolkogel is den President in het hoofd gedrongen en heeft het bijna
 <lb n="13" facs="#z_1_eSc_line_713bd3f1"/>geheel doorboord. De wonde is doodelijk. Sedert hij de wonde bekwam
-<lb n="14" facs="#z_1_eSc_line_f27dc4f6"/>is de President bewusteloos geweest en op dit oogenblik is hij zieltogend.
-<lb n="15" facs="#z_1_eSc_line_2e5c230d"/>„Omstreeks hetzelfde tijdstip is een moordenaar (welligt dezelfde per-
-<lb n="16" facs="#z_1_eSc_line_ebb28c55"/>soon) het verblijf van den heer Seward binnen getreden, voorgevende dat
-<lb n="17" facs="#z_1_eSc_line_a13f683c"/>hij hem over spoed vereischende aangelegenheden spreken moest. Naar
-<lb n="18" facs="#z_1_eSc_line_c247ebde"/>het vertrek, alwaar de heer Seward ziek lag, geleid zijnde, sprong hij
-<lb n="19" facs="#z_1_eSc_line_1710a157"/>naar de legerstede en bragt hij den zieke twee of drie wonden aan de
-<lb n="20" facs="#z_1_eSc_line_9561faa4"/>keel en in de borst toe. Men hoopt dat deze wonden niet doodelijk zijn,
-<lb n="21" facs="#z_1_eSc_line_412c16ed"/>maar men is daaromtrent niet gerust. De ziekeverpleegster riep den heer
-<lb n="22" facs="#z_1_eSc_line_f08ceb03"/>Frederik Seward, die zich in het naaste vertrek bevond; deze snelde
+<lb n="14" facs="#z_1_eSc_line_f27dc4f6"/>is de President bewusteloos geweest en <seg ana="#dying-dead">op dit oogenblik is hij zieltogend</seg>.</s></p>
+<p>
+<s n="b9"><lb n="15" facs="#z_1_eSc_line_2e5c230d"/>„Omstreeks hetzelfde tijdstip is een moordenaar (<seg ana="#second-assassin">welligt dezelfde per<pc>-</pc>
+<lb n="16" break="no" facs="#z_1_eSc_line_ebb28c55"/>soon</seg>) het verblijf van den heer <persName>Seward</persName> binnen getreden, voorgevende dat
+<lb n="17" facs="#z_1_eSc_line_a13f683c"/>hij hem over spoed vereischende aangelegenheden spreken moest.</s> <s n="b12">Naar
+<lb n="18" facs="#z_1_eSc_line_c247ebde"/>het vertrek, alwaar de heer <persName>Seward</persName> ziek lag, geleid zijnde, sprong hij
+<lb n="19" facs="#z_1_eSc_line_1710a157"/>naar de legerstede en bragt hij den zieke <seg ana="#seward-wounds">twee of drie wonden aan de
+<lb n="20" facs="#z_1_eSc_line_9561faa4"/>keel en in de borst</seg> toe.</s> <s n="b14">Men hoopt dat deze wonden niet doodelijk zijn,
+<lb n="21" facs="#z_1_eSc_line_412c16ed"/>maar men is daaromtrent niet gerust.</s> <s n="b10">De ziekeverpleegster riep den heer
+<lb n="22" facs="#z_1_eSc_line_f08ceb03"/><persName>Frederik Seward</persName>, die zich in het naaste vertrek bevond; deze snelde
 <lb n="23" facs="#z_1_eSc_line_c808eef1"/>naar de kamer van zijnen vader, ontmoette bij de deur den moordenaar
-<lb n="24" facs="#z_1_eSc_line_cef30acb"/>en werd door hem op eene of meer plaatsen gevaarlijk gewond.
-<lb n="25" facs="#z_1_eSc_line_09bfd2b1"/>„Men twijfelt aan de genezing van den heer Frederik Seward. Het
-<lb n="26" facs="#z_1_eSc_line_9fd77ae8"/>is niet waarschijnlijk dat de President den nacht doorkomt.
-<lb n="27" facs="#z_1_eSc_line_c4b2208c"/>„Er was gezegd dat de tooneelvoorstelling van dien avond ook door
-<lb n="28" facs="#z_1_eSc_line_7d13a1ee"/>den generaal Grant en zijne echtgenoot zou worden bijgewoond; maar
-<lb n="29" facs="#z_1_eSc_line_65b676d8"/>zij waren reeds van hier naar Burlington vertrokken.
-<lb n="30" facs="#z_1_eSc_line_ba022bd2"/>„Al de leden van het kabinet, behalve den heer Seward, bevinden
-<lb n="31" facs="#z_1_eSc_line_1ff01d51"/>zich thans bij den President. Ik heb den heer Seward bezocht; hij en
-<lb n="32" facs="#z_1_eSc_line_6393846c"/>zijn zoon liggen bewusteloos.”
-<lb n="33" facs="#z_1_eSc_line_f3bbbb18"/>Een iets later door den minister van oorlog uit Washington afgezon-
-<pb n="2" facs="#SC2_2"/>
-<lb n="34" facs="#z_2_eSc_line_55c40ff5"/>den berigt hield in, dat de President Lincoln in den ochtend van den
-<lb n="35" facs="#z_2_eSc_line_a5f57a68"/>15den, ten half acht ure, den geest gegeven had.
-<lb n="36" facs="#z_2_eSc_line_8d0fac7a"/>Kort daarna kwam te New York berigt dat de zoon van den staats-
-<lb n="37" facs="#z_2_eSc_line_e143d570"/>secretaris Seward insgelijks bezweken was.
-<lb n="38" facs="#z_2_eSc_line_0ef6b5da"/>Wilkes Booth, de persoon die den President de doodelijke wonde heeft
+<lb n="24" facs="#z_1_eSc_line_cef30acb"/>en werd door hem op eene of meer plaatsen gevaarlijk gewond.</s></p>
+<p>
+<s n="b15"><lb n="25" facs="#z_1_eSc_line_09bfd2b1"/>„<seg ana="#fred-fate">Men twijfelt aan de genezing van den heer <persName>Frederik Seward</persName></seg>.</s> <s n="b7"><seg ana="#dying-dead">Het
+<lb n="26" facs="#z_1_eSc_line_9fd77ae8"/>is niet waarschijnlijk dat de President den nacht doorkomt</seg>.</s></p>
+<p>
+<s n="b17"><lb n="27" facs="#z_1_eSc_line_c4b2208c"/>„Er was gezegd dat de tooneelvoorstelling van dien avond ook door
+<lb n="28" facs="#z_1_eSc_line_7d13a1ee"/>den generaal <persName>Grant</persName> en zijne echtgenoot zou worden bijgewoond; maar
+<lb n="29" facs="#z_1_eSc_line_65b676d8"/><seg ana="#grant-absence">zij waren reeds van hier naar <placeName>Burlington</placeName> vertrokken</seg>.</s></p>
+<p>
+<s n="b18"><lb n="30" facs="#z_1_eSc_line_ba022bd2"/>„Al de leden van het kabinet, behalve den heer <persName>Seward</persName>, bevinden
+<lb n="31" facs="#z_1_eSc_line_1ff01d51"/>zich thans bij den President. Ik heb den heer <persName>Seward</persName> bezocht; hij en
+<lb n="32" facs="#z_1_eSc_line_6393846c"/>zijn zoon liggen bewusteloos.”</s></p>
+<p>
+<s n="b8"><lb n="33" facs="#z_1_eSc_line_f3bbbb18"/>Een iets later door den minister van oorlog uit <placeName>Washington</placeName> afgezon<pc>-</pc>
+<pb n="2" break="no" facs="#SC2_2"/>
+<lb n="34" break="no" facs="#z_2_eSc_line_55c40ff5"/>den berigt hield in, dat de President <persName>Lincoln</persName> in den ochtend van den
+<lb n="35" facs="#z_2_eSc_line_a5f57a68"/><date when="1865-04-15">15den</date>, <seg ana="#time-death">ten <time when="07:30:00">half acht ure</time></seg>, <seg ana="#dying-dead">den geest gegeven had</seg>.</s></p>
+<p>
+<s n="b16"><lb n="36" facs="#z_2_eSc_line_8d0fac7a"/>Kort daarna kwam te <placeName>New York</placeName> berigt dat de zoon van den staats<pc>-</pc>
+<lb n="37" break="no" facs="#z_2_eSc_line_e143d570"/>secretaris <persName>Seward</persName> <seg ana="#fred-fate">insgelijks bezweken was</seg>.</s></p>
+<p>
+<s n="b19"><lb n="38" facs="#z_2_eSc_line_0ef6b5da"/><persName>Wilkes Booth</persName>, de persoon die den President de doodelijke wonde heeft
 <lb n="39" facs="#z_2_eSc_line_528fd0ca"/>toegebragt, had zich vroeger als een dolzinnig aanhanger der afvallige
-<lb n="40" facs="#z_2_eSc_line_bcad6c1b"/>staten doen kennen.
-<lb n="41" facs="#z_2_eSc_line_0f493db0"/>— Volgens een voorschrift der eedgenootschappelijke constitutie, het-
-<lb n="42" facs="#z_2_eSc_line_0a923cac"/>welk nu voor de tweede maal in toepassing komt, gaan bij ontstentenis
+<lb n="40" facs="#z_2_eSc_line_bcad6c1b"/>staten doen kennen.</s></p>
+<p>
+<s n="d4"><lb n="41" facs="#z_2_eSc_line_0f493db0"/>— Volgens een voorschrift der eedgenootschappelijke constitutie, het<pc>-</pc>
+<lb n="42" break="no" facs="#z_2_eSc_line_0a923cac"/>welk nu voor de tweede maal in toepassing komt, gaan bij ontstentenis
 <lb n="43" facs="#z_2_eSc_line_19e139e8"/>van den President der Unie al diens regten en pligten over op den
 <lb n="44" facs="#z_2_eSc_line_976bc858"/>Vice-president, voor al den tijd waarvoor de President gekozen was
-<lb n="45" facs="#z_2_eSc_line_1e991e7f"/>geworden. Dienovereenkomstig heeft de heer Johnson, de Vice-presi-
-<lb n="46" facs="#z_2_eSc_line_1011e3d8"/>dent, dadelijk na het sterven van den heer Lincoln, diens hooge betrek-
-<lb n="47" facs="#z_2_eSc_line_06428a06"/>king aanvaard met het afleggen van den voorgeschreven eed. Hij sprak
-<lb n="48" facs="#z_2_eSc_line_cc1ac610"/>daarbij deze woorden tot de aanwezige staatsdienaren:
-<lb n="49" facs="#z_2_eSc_line_e195abd6"/>„De pligten van den President zijn thans mijne pligten; ik zal ze
+<lb n="45" facs="#z_2_eSc_line_1e991e7f"/>geworden.</s> <s n="d5">Dienovereenkomstig heeft de heer <persName>Johnson</persName>, de Vice-presi<pc>-</pc>
+<lb n="46" break="no" facs="#z_2_eSc_line_1011e3d8"/>dent, dadelijk na het sterven van den heer <persName>Lincoln</persName>, diens hooge betrek<pc>-</pc>
+<lb n="47" break="no" facs="#z_2_eSc_line_06428a06"/>king aanvaard met het afleggen van den voorgeschreven eed. Hij sprak
+<lb n="48" facs="#z_2_eSc_line_cc1ac610"/>daarbij deze woorden tot de aanwezige staatsdienaren:</s></p>
+<p>
+<s n="d6"><lb n="49" facs="#z_2_eSc_line_e195abd6"/>„De pligten van den President zijn thans mijne pligten; ik zal ze
 <lb n="50" facs="#z_2_eSc_line_cc66b3d0"/>vervullen; de gevolgen zijn in Gods hand. Mijne heeren, ik zal steun
 <lb n="51" facs="#z_2_eSc_line_b3032580"/>bij u zoeken; ik weet dat ik uwe ondersteuning zal behoeven. Diep
 <lb n="52" facs="#z_2_eSc_line_a186387a"/>besef ik het ernstige van het tijdsgewricht en de verantwoordelijkheid
-<lb n="53" facs="#z_2_eSc_line_3c292edb"/>welke ik met deze hooge ambtsbetrekking op mij neem.”
-<lb n="54" facs="#z_2_eSc_line_77cf3683"/>Naar gemeld wordt heeft de houding van den heer Johnson bij die
-<lb n="55" facs="#z_2_eSc_line_6bb76fab"/>gelegenheid eenen zeer gunstigen indruk gemaakt.
-<lb n="56" facs="#z_2_eSc_line_019b634f"/>— De minister van oorlog der Unie, de heer Stanton, heeft den
-<lb n="57" facs="#z_2_eSc_line_83b3699c"/>Amerikaanschen gezant te Londen een berigt van Lincoln's dood gezon-
-<lb n="58" facs="#z_2_eSc_line_7ca89905"/>den, hetwelk aan de Londensche dagbladen is medegedeeld, en het
-<lb n="59" facs="#z_2_eSc_line_7c216889"/>volgende inhoudt:
-<lb n="60" facs="#z_2_eSc_line_a0d5a75d"/>„Het is zeker dat al die gruwelijke misdaden zijn gepleegd ingevolge
-<lb n="61" facs="#z_2_eSc_line_1e286028"/>eene zamenzwering, door oproerlingen gesmeed en beraamd onder voor-
-<lb n="62" facs="#z_2_eSc_line_4feb73b5"/>wendsel van het Zuiden te wreken en de zaak des opstands te bevor-
-<lb n="63" facs="#z_2_eSc_line_1c619afb"/>deren; degenen, die het snoode plan hebben uitgevoerd, hopen wij
-<lb n="64" facs="#z_2_eSc_line_6f43319b"/>evenwel te vatten.
-<lb n="65" facs="#z_2_eSc_line_353ed228"/>„Gisteren ochtend, den 14den, had de President Lincoln nog eene
-<lb n="66" facs="#z_2_eSc_line_b76c2b6c"/>kabinetsvergadering gehouden, waarin ook de generaal Grant tegen-
-<lb n="67" facs="#z_2_eSc_line_bb5964e9"/>woordig was. De President was toen blijmoediger en opgeruimder, dan
+<lb n="53" facs="#z_2_eSc_line_3c292edb"/>welke ik met deze hooge ambtsbetrekking op mij neem.”</s></p>
+<p>
+<s n="d7"><lb n="54" facs="#z_2_eSc_line_77cf3683"/>Naar gemeld wordt heeft de houding van den heer <persName>Johnson</persName> bij die
+<lb n="55" facs="#z_2_eSc_line_6bb76fab"/>gelegenheid eenen zeer gunstigen indruk gemaakt.</s></p>
+<p>
+<s n="c1"><lb n="56" facs="#z_2_eSc_line_019b634f"/>— De minister van oorlog der Unie, de heer <persName>Stanton</persName>, heeft den
+<lb n="57" facs="#z_2_eSc_line_83b3699c"/>Amerikaanschen gezant te <placeName>Londen</placeName> een berigt van <persName>Lincoln</persName>'s dood gezon<pc>-</pc>
+<lb n="58" break="no" facs="#z_2_eSc_line_7ca89905"/>den, hetwelk aan de Londensche dagbladen is medegedeeld, en het
+<lb n="59" facs="#z_2_eSc_line_7c216889"/>volgende inhoudt:</s></p>
+<p>
+<s n="c2"><lb n="60" facs="#z_2_eSc_line_a0d5a75d"/>„Het is zeker dat al die gruwelijke misdaden zijn gepleegd ingevolge
+<lb n="61" facs="#z_2_eSc_line_1e286028"/>eene zamenzwering, door oproerlingen gesmeed en beraamd onder voor<pc>-</pc>
+<lb n="62" break="no" facs="#z_2_eSc_line_4feb73b5"/>wendsel van het Zuiden te wreken en de zaak des opstands te bevor<pc>-</pc>
+<lb n="63" break="no" facs="#z_2_eSc_line_1c619afb"/>deren; degenen, die het snoode plan hebben uitgevoerd, hopen wij
+<lb n="64" facs="#z_2_eSc_line_6f43319b"/>evenwel te vatten.</s></p>
+<p>
+<s n="c3"><lb n="65" facs="#z_2_eSc_line_353ed228"/>„Gisteren ochtend, den <date when="1865-04-14">14den</date>, had de President <persName>Lincoln</persName> nog eene
+<lb n="66" facs="#z_2_eSc_line_b76c2b6c"/>kabinetsvergadering gehouden, waarin ook de generaal <persName>Grant</persName> tegen<pc>-</pc>
+<lb n="67" break="no" facs="#z_2_eSc_line_bb5964e9"/>woordig was. De President was toen blijmoediger en opgeruimder, dan
 <lb n="68" facs="#z_2_eSc_line_3e9f1be0"/>ik hem ooit gezien had, verblijdde zich in het nabij zijnde vooruitzigt
-<lb n="69" facs="#z_2_eSc_line_27f41ee5"/>op eenen hechten en duurzamen vrede binnen 's lands en met het buiten-
-<lb n="70" facs="#z_2_eSc_line_7daf964d"/>land, en gaf treffende blijken van de zachtmoedigheid en menschlievend-
-<lb n="71" facs="#z_2_eSc_line_8c43fefe"/>heid van zijn karakter, van de teerhartigheid en vergevensgezindheid,
-<lb n="72" facs="#z_2_eSc_line_4414f7c9"/>die hem zoo zeer onderscheidden.
-<lb n="73" facs="#z_2_eSc_line_0d2b3d8b"/>„Hoe groot de gruwelen ook zijn, die 's lands vijanden hebben te
-<lb n="74" facs="#z_2_eSc_line_da29ad19"/>baat genomen, het is niet te denken dat daardoor de volksgeest ver-
-<lb n="75" facs="#z_2_eSc_line_8a7a029f"/>flaauwen zal of de volslagene demping des opstands zal worden vertraagd.”
-<lb n="76" facs="#z_2_eSc_line_5cd2f3ea"/>— Den 15den is door den generaal Anger, den militairen bevelhebber
-<lb n="77" facs="#z_2_eSc_line_4f532d77"/>te Washington, eene belooning van tien duizend dollars uitgeloofd voor
-<lb n="78" facs="#z_2_eSc_line_575d0807"/>het vatten van den persoon die den President heeft vermoord.
-<lb n="79" facs="#z_2_eSc_line_bbd042fe"/>— Den 15den dezer was men te New York niet met zekerheid on-
-<lb n="80" facs="#z_2_eSc_line_d7c13192"/>derrigt omtrent de bewegingen der Zuidelijke legerafdeeling van den
-<lb n="81" facs="#z_2_eSc_line_bad08489"/>generaal Johnstone, die laatstelijk bij Raleigh in Noord Carolina stond;
-<lb n="82" facs="#z_2_eSc_line_fda5d1ce"/>volgens geruchten zou zij zich van daar zuidwestwaarts gerigt hebben.
-<lb n="83" facs="#z_2_eSc_line_15ccdc4e"/>Men had te New York kennis gekregen van eene proclamatie van den
-<lb n="84" facs="#z_2_eSc_line_69d91a6d"/>President Jefferson Davis, na den val van Richmond te Danville uit-
-<lb n="85" facs="#z_2_eSc_line_6aafd960"/>gevaardigd, en de verklaring inhoudende dat hij den strijd niet opgaf.
-<lb n="86" facs="#z_2_eSc_line_2c31aad8"/>Doch dit stuk was gedagteekend den 6den April, dus vóór dat de generaal
-<lb n="87" facs="#z_2_eSc_line_25356f19"/>Lee zich met het beste deel van de krijgsmagt der Confoederatie had
-<lb n="88" facs="#z_2_eSc_line_5c685a47"/>overgegeven.
+<lb n="69" facs="#z_2_eSc_line_27f41ee5"/>op eenen hechten en duurzamen vrede binnen 's lands en met het buiten<pc>-</pc>
+<lb n="70" break="no" facs="#z_2_eSc_line_7daf964d"/>land, en gaf treffende blijken van de zachtmoedigheid en menschlievend<pc>-</pc>
+<lb n="71" break="no" facs="#z_2_eSc_line_8c43fefe"/>heid van zijn karakter, van de teerhartigheid en vergevensgezindheid,
+<lb n="72" facs="#z_2_eSc_line_4414f7c9"/>die hem zoo zeer onderscheidden.</s></p>
+<p>
+<s n="c4"><lb n="73" facs="#z_2_eSc_line_0d2b3d8b"/>„Hoe groot de gruwelen ook zijn, die 's lands vijanden hebben te
+<lb n="74" facs="#z_2_eSc_line_da29ad19"/>baat genomen, het is niet te denken dat daardoor de volksgeest ver<pc>-</pc>
+<lb n="75" break="no" facs="#z_2_eSc_line_8a7a029f"/>flaauwen zal of de volslagene demping des opstands zal worden vertraagd.”</s></p>
+<p>
+<s n="d10"><lb n="76" facs="#z_2_eSc_line_5cd2f3ea"/>— Den <date when="1865-04-15">15den</date> is door den generaal <persName>Anger</persName><note>A slip for <hi rend="italic">Augur</hi>.</note>, den militairen bevelhebber
+<lb n="77" facs="#z_2_eSc_line_4f532d77"/>te <placeName>Washington</placeName>, eene belooning van tien duizend dollars uitgeloofd voor
+<lb n="78" facs="#z_2_eSc_line_575d0807"/>het vatten van den persoon die den President heeft vermoord.</s></p>
+<p>
+<s n="w1"><lb n="79" facs="#z_2_eSc_line_bbd042fe"/>— Den <date when="1865-04-15">15den</date> dezer was men te <placeName>New York</placeName> niet met zekerheid on<pc>-</pc>
+<lb n="80" break="no" facs="#z_2_eSc_line_d7c13192"/>derrigt omtrent de bewegingen der Zuidelijke legerafdeeling van den
+<lb n="81" facs="#z_2_eSc_line_bad08489"/>generaal <persName>Johnstone</persName>, die laatstelijk bij <placeName>Raleigh</placeName> in <placeName>Noord Carolina</placeName> stond;
+<lb n="82" facs="#z_2_eSc_line_fda5d1ce"/>volgens geruchten zou zij zich van daar zuidwestwaarts gerigt hebben.</s></p>
+<p>
+<s n="w2"><lb n="83" facs="#z_2_eSc_line_15ccdc4e"/>Men had te <placeName>New York</placeName> kennis gekregen van eene proclamatie van den
+<lb n="84" facs="#z_2_eSc_line_69d91a6d"/>President <persName>Jefferson Davis</persName>, na den val van <placeName>Richmond</placeName> te <placeName>Danville</placeName> uit<pc>-</pc>
+<lb n="85" break="no" facs="#z_2_eSc_line_6aafd960"/>gevaardigd, en de verklaring inhoudende dat hij den strijd niet opgaf.
+<lb n="86" facs="#z_2_eSc_line_2c31aad8"/>Doch dit stuk was gedagteekend den <date when="1865-04-06">6den April</date>, dus vóór dat de generaal
+<lb n="87" facs="#z_2_eSc_line_25356f19"/><persName>Lee</persName> zich met het beste deel van de krijgsmagt der Confoederatie had
+<lb n="88" facs="#z_2_eSc_line_5c685a47"/>overgegeven.</s>
 </p>
     </body>
   </text>
