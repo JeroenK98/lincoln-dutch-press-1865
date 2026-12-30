@@ -158,116 +158,117 @@
   <text xml:lang="nl">
     <body>
       <pb n="1" facs="#HC_1"/>
+      <head>
+<lb n="1" facs="#z_1_eSc_line_1623f7e6"/><placeName>LONDEN</placeName>, <date when="1865-04-26">26 April</date>.</head>
       <p>
-<lb n="1" facs="#z_1_eSc_line_1623f7e6"/>LONDEN, 26 April.
-<lb n="2" facs="#z_1_eSc_line_b4433263"/>Omtrent het vermoorden van den President Lincoln be-
-<lb n="3" facs="#z_1_eSc_line_f96b1bba"/>helzen de met de Nova-Scotian aangebragte tijdingen uit
-<lb n="4" facs="#z_1_eSc_line_5a286b7a"/>Nieuw-York, loopende tot den middag van den 15den
-<lb n="5" facs="#z_1_eSc_line_d9d7b2f1"/>dezer, (behalve het reeds medegedeelde) de volgende bij-
-<lb n="6" facs="#z_1_eSc_line_5cc6b38d"/>zonderheden:
-<lb n="7" facs="#z_1_eSc_line_a79062a0"/>De moord-aanslag werd in den avond van den 14den om-
-<lb n="8" facs="#z_1_eSc_line_0f6d4cea"/>streeks half elf ure uitgevoerd, terwijl de heer Lincoln,
-<lb n="9" facs="#z_1_eSc_line_f0e7cdcd"/>met zijne echtgenoote en twee vrienden, zich in Ford's-
-<lb n="10" facs="#z_1_eSc_line_a00cc72f"/>schouwburg in zijne bijzondere loge bevond. De moorde-
-<lb n="11" facs="#z_1_eSc_line_6965dbd5"/>naar trad, gedurende eene pauze van de voorstelling,
-<lb n="12" facs="#z_1_eSc_line_7e6edb69"/>haastig de loge binnen, plaatste zich achter den Presi-
-<lb n="13" facs="#z_1_eSc_line_b0961803"/>dent en doorschoot hem terstond het hoofd met een ge-
-<lb n="14" facs="#z_1_eSc_line_e045ca44"/>woon eenloops pistool. Hij sprong daarna op het tooneel
-<lb n="15" facs="#z_1_eSc_line_0534034a"/>en riep, een groot mes of een dolk rondzwaaijende, in
-<lb n="16" facs="#z_1_eSc_line_be72d9e3"/>'t Latijn uit: „Sic semper tyrannis” („zoo moet het altijd
-<lb n="17" facs="#z_1_eSc_line_ae14938e"/>met tirannen gaan!”). Hij ontsnapte vervolgens door het
-<lb n="18" facs="#z_1_eSc_line_54339741"/>achtergedeelte van den schouwburg.
-<lb n="19" facs="#z_1_eSc_line_966dd4a6"/>Voor den moordenaar wordt gehouden de tooneelspeler
-<lb n="20" facs="#z_1_eSc_line_19e03476"/>Wilkes Booth. Hij is, naar men meent, terstond na het
-<lb n="21" facs="#z_1_eSc_line_bab69d83"/>volvoeren der daad uit Washington ontsnapt met een voor
+<s n="b1"><lb n="2" facs="#z_1_eSc_line_b4433263"/>Omtrent het vermoorden van den President <persName><hi rend="italic">Lincoln</hi></persName> be<pc>-</pc>
+<lb n="3" break="no" facs="#z_1_eSc_line_f96b1bba"/>helzen de met de <name type="ship"><hi rend="italic">Nova-Scotian</hi></name> aangebragte tijdingen uit
+<lb n="4" facs="#z_1_eSc_line_5a286b7a"/><placeName>Nieuw-York</placeName>, loopende tot den middag van den <date when="1865-04-15">15den</date>
+<lb n="5" facs="#z_1_eSc_line_d9d7b2f1"/>dezer, (behalve het reeds medegedeelde) de volgende bij<pc>-</pc>
+<lb n="6" break="no" facs="#z_1_eSc_line_5cc6b38d"/>zonderheden:</s></p>
+<p><s n="b2"><lb n="7" facs="#z_1_eSc_line_a79062a0"/>De moord-aanslag werd in den avond van den <date when="1865-04-14">14den</date> om<pc>-</pc>
+<lb n="8" break="no" facs="#z_1_eSc_line_0f6d4cea"/>streeks <seg ana="#time-shooting"><time when="22:30:00">half elf ure</time></seg> uitgevoerd, terwijl de heer <persName><hi rend="italic">Lincoln</hi></persName>,
+<lb n="9" facs="#z_1_eSc_line_f0e7cdcd"/>met zijne echtgenoote en twee vrienden, zich in <placeName>Ford's-
+<lb n="10" break="no" facs="#z_1_eSc_line_a00cc72f"/>schouwburg</placeName> in zijne bijzondere loge bevond. De moorde<pc>-</pc>
+<lb n="11" break="no" facs="#z_1_eSc_line_6965dbd5"/>naar trad, <seg ana="#entry">gedurende eene pauze van de voorstelling,
+<lb n="12" facs="#z_1_eSc_line_7e6edb69"/>haastig de loge binnen</seg>, plaatste zich achter den Presi<pc>-</pc>
+<lb n="13" break="no" facs="#z_1_eSc_line_b0961803"/>dent en doorschoot hem terstond het hoofd met een ge<pc>-</pc>
+<lb n="14" break="no" facs="#z_1_eSc_line_e045ca44"/>woon eenloops pistool.</s> <s n="b3">Hij sprong daarna op het tooneel</s>
+<s n="b4"><lb n="15" facs="#z_1_eSc_line_0534034a"/>en riep, een groot mes of een dolk rondzwaaijende, in
+<lb n="16" facs="#z_1_eSc_line_be72d9e3"/>'t Latijn uit: „<seg ana="#assassin-words"><foreign xml:lang="la"><hi rend="italic">Sic semper tyrannis</hi></foreign></seg>” („zoo moet het altijd
+<lb n="17" facs="#z_1_eSc_line_ae14938e"/>met tirannen gaan!”).</s> <s n="b5">Hij ontsnapte vervolgens door het
+<lb n="18" facs="#z_1_eSc_line_54339741"/>achtergedeelte van den schouwburg.</s></p>
+<p><s n="b19"><lb n="19" facs="#z_1_eSc_line_966dd4a6"/>Voor den moordenaar wordt gehouden de tooneelspeler
+<lb n="20" facs="#z_1_eSc_line_19e03476"/><persName><hi rend="italic">Wilkes Booth</hi></persName>.</s> <s n="b20">Hij is, naar men meent, terstond na het
+<lb n="21" facs="#z_1_eSc_line_bab69d83"/>volvoeren der daad uit <placeName>Washington</placeName> ontsnapt met een voor
 <lb n="22" facs="#z_1_eSc_line_63e4c94d"/>zijne vlugt gereed staand paard. Men verzekert echter,
-<lb n="23" facs="#z_1_eSc_line_d416b764"/>dat hij reeds gearresteerd is. Onder zijne goederen is,
+<lb n="23" facs="#z_1_eSc_line_d416b764"/><seg ana="#booth">dat hij reeds gearresteerd is</seg>.</s> <s n="b21">Onder zijne goederen is,
 <lb n="24" facs="#z_1_eSc_line_60e9d08f"/>naar men zegt, een brief gevonden, waaruit zou blijken,
-<lb n="25" facs="#z_1_eSc_line_e48f871c"/>dat de moordaanslag reeds vóór den 4den Maart (den dag,
-<lb n="26" facs="#z_1_eSc_line_7254e1f9"/>waarop het tweede Presidentschap van den heer Lincoln
-<lb n="27" facs="#z_1_eSc_line_04197626"/>is ingegaan) beraamd was, maar dat de uitvoering ver-
-<lb n="28" facs="#z_1_eSc_line_60621dfc"/>schoven is op verlangen van een deelgenoot in het complot.
-<lb n="29" facs="#z_1_eSc_line_f59b3c68"/>Men vermoedt, dat deze deelgenoot de persoon is, die
+<lb n="25" facs="#z_1_eSc_line_e48f871c"/>dat de moordaanslag reeds vóór den <date when="1865-03-04">4den Maart</date> (den dag,
+<lb n="26" facs="#z_1_eSc_line_7254e1f9"/>waarop het tweede Presidentschap van den heer <persName><hi rend="italic">Lincoln</hi></persName>
+<lb n="27" facs="#z_1_eSc_line_04197626"/>is ingegaan) beraamd was, maar dat de uitvoering ver<pc>-</pc>
+<lb n="28" break="no" facs="#z_1_eSc_line_60621dfc"/>schoven is op verlangen van een deelgenoot in het complot.</s>
+<s n="b22"><lb n="29" facs="#z_1_eSc_line_f59b3c68"/>Men vermoedt, dat deze deelgenoot de persoon is, die
 <lb n="30" facs="#z_1_eSc_line_fe14595c"/>den moord-aanslag tegen het leven van den staats-secretaris
-<lb n="31" facs="#z_1_eSc_line_bf042cdc"/>Seward volvoerd heeft. Deze tweede persoon was bij het
-<lb n="32" facs="#z_1_eSc_line_fa1199a4"/>afzenden der laatste berigten nog onbekend. Men meent,
+<lb n="31" facs="#z_1_eSc_line_bf042cdc"/><persName><hi rend="italic">Seward</hi></persName> volvoerd heeft. Deze tweede persoon was bij het
+<lb n="32" facs="#z_1_eSc_line_fa1199a4"/>afzenden der laatste berigten <seg ana="#second-assassin">nog onbekend</seg>. Men meent,
 <lb n="33" facs="#z_1_eSc_line_07f17be8"/>dat hij insgelijks met een voor hem gereed gehouden paard
-<lb n="34" facs="#z_1_eSc_line_5e46d3e0"/>uit Washington gevlugt is.
-<lb n="35" facs="#z_1_eSc_line_eaded1bb"/>De aanslag tegen het leven van den heer Seward is ge-
-<lb n="36" facs="#z_1_eSc_line_7c49a3e8"/>lijktijdig met den moord van den President Lincoln uitge-
-<lb n="37" facs="#z_1_eSc_line_1e30aa0c"/>voerd. De dader meldde zich aan de woning van den heer
-<lb n="38" facs="#z_1_eSc_line_1a06ec6f"/>Seward aan, onder voorgeven, dat hij door diens genees-
-<lb n="39" facs="#z_1_eSc_line_cdfce61a"/>heer belast was met het bezorgen en persoonlijk toedienen
-<lb n="40" facs="#z_1_eSc_line_8687cbcf"/>van een geneesmiddel. Den huisbediende, die hem terug-
-<lb n="41" facs="#z_1_eSc_line_280cd252"/>hield, op zijde werpende, spoedde hij zich naar het boven-
-<lb n="42" facs="#z_1_eSc_line_12e2c3b3"/>vertrek, alwaar de heer Seward, aan de bekende arm- en
-<lb n="43" facs="#z_1_eSc_line_ee22647c"/>kaak-breuk lijdende, te bed lag; bragt aan den heer Fre-
-<lb n="44" facs="#z_1_eSc_line_6552dbdf"/>derik Seward (den zoon van den staats-secretaris), die den
-<lb n="45" facs="#z_1_eSc_line_b2598351"/>indringer trachtte tegen te houden, met een hard voorwerp
-<lb n="46" facs="#z_1_eSc_line_f940ab2a"/>een paar hevige slagen op 't hoofd toe, sloeg ook twee an-
-<pb n="2" facs="#HC_2"/>
-<lb n="47" facs="#z_2_eSc_line_e89fd85e"/>dere personen, die den zieke oppasten, ter neder en wierp
-<lb n="48" facs="#z_2_eSc_line_4e9ceb1e"/>zich daarna met een dolk op den heer Seward, wien hij
-<lb n="49" facs="#z_2_eSc_line_88ae473e"/>verscheidene wonden in de borst en het aangezigt toebragt.
-<lb n="50" facs="#z_2_eSc_line_3e335f45"/>Even snel als hij was binnengedrongen, verliet hij het
-<lb n="51" facs="#z_2_eSc_line_27cd0c1b"/>huis. — De heer Frederik Seward is in den loop van
-<lb n="52" facs="#z_2_eSc_line_e628f0a9"/>den 15den aan de bekomen hoofd-wonden bezweken. De
-<lb n="53" facs="#z_2_eSc_line_af171aa1"/>toestand zijns vaders was, bij het afzenden der laatste be-
-<lb n="54" facs="#z_2_eSc_line_e595bc69"/>rigten, gevaarlijk, doch niet hopeloos.
-<lb n="55" facs="#z_2_eSc_line_b202a0e2"/>Deze vreesselijke gebeurtenissen hebben overal, waar zij
+<lb n="34" facs="#z_1_eSc_line_5e46d3e0"/>uit <placeName>Washington</placeName> gevlugt is.</s></p>
+<p><s n="b9"><lb n="35" facs="#z_1_eSc_line_eaded1bb"/>De aanslag tegen het leven van den heer <persName><hi rend="italic">Seward</hi></persName> is ge<pc>-</pc>
+<lb n="36" break="no" facs="#z_1_eSc_line_7c49a3e8"/>lijktijdig met den moord van den President <persName><hi rend="italic">Lincoln</hi></persName> uitge<pc>-</pc>
+<lb n="37" break="no" facs="#z_1_eSc_line_1e30aa0c"/>voerd. De dader meldde zich aan de woning van den heer
+<lb n="38" facs="#z_1_eSc_line_1a06ec6f"/><persName><hi rend="italic">Seward</hi></persName> aan, onder voorgeven, dat hij door diens genees<pc>-</pc>
+<lb n="39" break="no" facs="#z_1_eSc_line_cdfce61a"/>heer belast was met het bezorgen en persoonlijk toedienen
+<lb n="40" facs="#z_1_eSc_line_8687cbcf"/>van een geneesmiddel. Den huisbediende, die hem terug<pc>-</pc>
+<lb n="41" break="no" facs="#z_1_eSc_line_280cd252"/>hield, op zijde werpende, spoedde hij zich naar het boven<pc>-</pc>
+<lb n="42" break="no" facs="#z_1_eSc_line_12e2c3b3"/>vertrek, alwaar de heer <persName><hi rend="italic">Seward</hi></persName>, aan de bekende arm- en
+<lb n="43" facs="#z_1_eSc_line_ee22647c"/>kaak-breuk lijdende, te bed lag;</s> <s n="b10">bragt aan den heer <persName><hi rend="italic">Fre<pc>-</pc>
+<lb n="44" break="no" facs="#z_1_eSc_line_6552dbdf"/>derik Seward</hi></persName> (den zoon van den staats-secretaris), die den
+<lb n="45" facs="#z_1_eSc_line_b2598351"/>indringer trachtte tegen te houden, <seg ana="#fred-weapon">met een hard voorwerp</seg>
+<lb n="46" facs="#z_1_eSc_line_f940ab2a"/>een paar hevige slagen op 't hoofd toe,</s> <s n="b11">sloeg ook twee an<pc>-</pc>
+<pb n="2" break="no" facs="#HC_2"/>
+<lb n="47" break="no" facs="#z_2_eSc_line_e89fd85e"/>dere personen, die den zieke oppasten, ter neder</s> <s n="b12">en wierp
+<lb n="48" facs="#z_2_eSc_line_4e9ceb1e"/>zich daarna met een dolk op den heer <persName><hi rend="italic">Seward</hi></persName>, wien hij
+<lb n="49" facs="#z_2_eSc_line_88ae473e"/><seg ana="#seward-wounds">verscheidene wonden in de borst en het aangezigt</seg> toebragt.</s>
+<s n="b13"><lb n="50" facs="#z_2_eSc_line_3e335f45"/>Even snel als hij was binnengedrongen, verliet hij het
+<lb n="51" facs="#z_2_eSc_line_27cd0c1b"/>huis.</s> <s n="b16">— De heer <persName><hi rend="italic">Frederik Seward</hi></persName> is in den loop van
+<lb n="52" facs="#z_2_eSc_line_e628f0a9"/>den <date when="1865-04-15">15den</date> <seg ana="#fred-fate">aan de bekomen hoofd-wonden bezweken</seg>.</s> <s n="b14">De
+<lb n="53" facs="#z_2_eSc_line_af171aa1"/>toestand zijns vaders was, bij het afzenden der laatste be<pc>-</pc>
+<lb n="54" break="no" facs="#z_2_eSc_line_e595bc69"/>rigten, gevaarlijk, doch niet hopeloos.</s></p>
+<p><s n="d9"><lb n="55" facs="#z_2_eSc_line_b202a0e2"/>Deze vreesselijke gebeurtenissen hebben overal, waar zij
 <lb n="56" facs="#z_2_eSc_line_607d720e"/>bekend werden, eene onbeschrijfelijke opschudding, eene
 <lb n="57" facs="#z_2_eSc_line_e625560c"/>algemeene verslagenheid en de levendigste verontwaardiging
-<lb n="58" facs="#z_2_eSc_line_c5e12ef5"/>gewekt. Geheel Nieuw-York was den 15den met zwarte
+<lb n="58" facs="#z_2_eSc_line_c5e12ef5"/>gewekt. Geheel <placeName>Nieuw-York</placeName> was den <date when="1865-04-15">15den</date> met zwarte
 <lb n="59" facs="#z_2_eSc_line_14d47899"/>stoffen, ten teeken van rouw, behangen, en alle bezigheden
-<lb n="60" facs="#z_2_eSc_line_51cdecf9"/>stonden er stil. — De militaire commandant te Washington
+<lb n="60" facs="#z_2_eSc_line_51cdecf9"/>stonden er stil.</s> <s n="d10">- De militaire commandant te <placeName>Washington</placeName>
 <lb n="61" facs="#z_2_eSc_line_8e280e7a"/>heeft eene belooning van 10,000 dollars uitgeloofd voor het
-<lb n="62" facs="#z_2_eSc_line_b45cd12f"/>arresteren van den moordenaar.
-<lb n="63" facs="#z_2_eSc_line_dfa221f6"/>In den ochtend nadat de heer Lincoln bezweken was,
-<lb n="64" facs="#z_2_eSc_line_73891c1c"/>heeft de Vice-president der Unie, de heer Andries Johnson,
-<lb n="65" facs="#z_2_eSc_line_dcc5417e"/>die nu volgens de staatsregeling geroepen is om de betrek-
-<lb n="66" facs="#z_2_eSc_line_283a5c26"/>king van President gedurende den nog overigen tijd van
-<lb n="67" facs="#z_2_eSc_line_75cf72b5"/>het den 4den Maart jl. ingegane vierjarige nieuwe President-
-<lb n="68" facs="#z_2_eSc_line_b3e599e5"/>schap van den heer Lincoln te vervullen, die waardigheid
+<lb n="62" facs="#z_2_eSc_line_b45cd12f"/>arresteren van den moordenaar.</s></p>
+<p><s n="d5"><lb n="63" facs="#z_2_eSc_line_dfa221f6"/>In den ochtend nadat de heer <persName><hi rend="italic">Lincoln</hi></persName> <seg ana="#dying-dead">bezweken was</seg>,
+<lb n="64" facs="#z_2_eSc_line_73891c1c"/>heeft de Vice-president der Unie, de heer <persName><hi rend="italic">Andries Johnson</hi></persName>,
+<lb n="65" facs="#z_2_eSc_line_dcc5417e"/>die nu volgens de staatsregeling geroepen is om de betrek<pc>-</pc>
+<lb n="66" break="no" facs="#z_2_eSc_line_283a5c26"/>king van President gedurende den nog overigen tijd van
+<lb n="67" facs="#z_2_eSc_line_75cf72b5"/>het den <date when="1865-03-04">4den Maart <choice><abbr>jl.</abbr><expan>jongstleden</expan></choice></date> ingegane vierjarige nieuwe President<pc>-</pc>
+<lb n="68" break="no" facs="#z_2_eSc_line_b3e599e5"/>schap van den heer <persName><hi rend="italic">Lincoln</hi></persName> te vervullen, die waardigheid
 <lb n="69" facs="#z_2_eSc_line_7b7652ea"/>aanvaard. Den daartoe voorgeschreven eed in handen van
-<lb n="70" facs="#z_2_eSc_line_5af9e42b"/>den hoogsten regterlijken ambtenaar, den heer Chase, af-
-<lb n="71" facs="#z_2_eSc_line_efbd97e4"/>gelegd hebbende, heeft hij de aanwezige ministers en
-<lb n="72" facs="#z_2_eSc_line_a19c1159"/>andere staatsdienaren in de volgende bewoordingen toege-
-<lb n="73" facs="#z_2_eSc_line_e9b79194"/>sproken: „Ik zal de taak, die van nu af op mij rust,
+<lb n="70" facs="#z_2_eSc_line_5af9e42b"/>den hoogsten regterlijken ambtenaar, den heer <persName><hi rend="italic">Chase</hi></persName>, af<pc>-</pc>
+<lb n="71" break="no" facs="#z_2_eSc_line_efbd97e4"/>gelegd hebbende, heeft hij de aanwezige ministers en
+<lb n="72" facs="#z_2_eSc_line_a19c1159"/>andere staatsdienaren in de volgende bewoordingen toege<pc>-</pc>
+<lb n="73" break="no" facs="#z_2_eSc_line_e9b79194"/>sproken:</s> <s n="d6">„Ik zal de taak, die van nu af op mij rust,
 <lb n="74" facs="#z_2_eSc_line_ccb1e861"/>volbrengen. De uitslag zal van God afhangen. Ik zal
 <lb n="75" facs="#z_2_eSc_line_fae4691a"/>steunen op u, mijne heeren. Ik gevoel, dat ik uwen
 <lb n="76" facs="#z_2_eSc_line_a3289e21"/>bijstand noodig heb. Ik besef diep het gewigt van dit
-<lb n="77" facs="#z_2_eSc_line_b9a4f3e7"/>oogenblik, en gevoel, welke zware pligten en groote ver-
-<lb n="78" facs="#z_2_eSc_line_1cf600e2"/>antwoordelijkheid de betrekking, die ik nu aanvaard,
-<lb n="79" facs="#z_2_eSc_line_0156a709"/>medebrengt.”
-<lb n="80" facs="#z_2_eSc_line_8933143a"/>De hier officieel bekend gemaakte mededeeling van den
-<lb n="81" facs="#z_2_eSc_line_9d2f4e35"/>minister Stanton aan den noord-americaanschen gezant,
-<lb n="82" facs="#z_2_eSc_line_6d4da504"/>den heer Adams, omtrent het vermoorden van den Presi-
-<lb n="83" facs="#z_2_eSc_line_54e52452"/>dent Lincoln, behelst ten slotte het volgende:
-<lb n="84" facs="#z_2_eSc_line_c53e53b7"/>„Ik kan nu niets zeggen van den invloed, dien de gru-
-<lb n="85" facs="#z_2_eSc_line_8b3901af"/>welijke moord van den President op den loop van zaken
+<lb n="77" facs="#z_2_eSc_line_b9a4f3e7"/>oogenblik, en gevoel, welke zware pligten en groote ver<pc>-</pc>
+<lb n="78" break="no" facs="#z_2_eSc_line_1cf600e2"/>antwoordelijkheid de betrekking, die ik nu aanvaard,
+<lb n="79" facs="#z_2_eSc_line_0156a709"/>medebrengt.”</s></p>
+<p><s n="c1"><lb n="80" facs="#z_2_eSc_line_8933143a"/>De hier officieel bekend gemaakte mededeeling van den
+<lb n="81" facs="#z_2_eSc_line_9d2f4e35"/>minister <persName><hi rend="italic">Stanton</hi></persName> aan den noord-americaanschen gezant,
+<lb n="82" facs="#z_2_eSc_line_6d4da504"/>den heer <persName><hi rend="italic">Adams</hi></persName>, omtrent het vermoorden van den Presi<pc>-</pc>
+<lb n="83" break="no" facs="#z_2_eSc_line_54e52452"/>dent <persName><hi rend="italic">Lincoln</hi></persName>, behelst ten slotte het volgende:</s></p>
+<p><s n="c4"><lb n="84" facs="#z_2_eSc_line_c53e53b7"/>„Ik kan nu niets zeggen van den invloed, dien de gru<pc>-</pc>
+<lb n="85" break="no" facs="#z_2_eSc_line_8b3901af"/>welijke moord van den President op den loop van zaken
 <lb n="86" facs="#z_2_eSc_line_e1f69e86"/>in dit land zal hebben; maar ik zal alleen dit hierbij voegen,
 <lb n="87" facs="#z_2_eSc_line_09279690"/>dat, hoe afschuwelijk ook de daden mogen zijn, waartoe
 <lb n="88" facs="#z_2_eSc_line_cf2bfbdc"/>'s lands vijanden zijn overgegaan, het niet te verwachten
 <lb n="89" facs="#z_2_eSc_line_589cd2b7"/>is, dat zij het verder geheel dempen van den opstand in
-<lb n="90" facs="#z_2_eSc_line_ec983988"/>'t minst vertragen zullen.”
-<lb n="91" facs="#z_2_eSc_line_f40af9aa"/>Den 15den liep te Nieuw-York het gerucht, dat de heer
-<lb n="92" facs="#z_2_eSc_line_9dbb4da9"/>Adams uit Londen teruggeroepen zou worden, om tijdelijk
-<lb n="93" facs="#z_2_eSc_line_353b4716"/>den heer Seward als staats-secretaris te vervangen.
-<lb n="94" facs="#z_2_eSc_line_7292a608"/>Den 14den heeft de generaal Grant zijn hoofdkwartier
-<lb n="95" facs="#z_2_eSc_line_ccc8f52d"/>naar Washington verplaatst. — De generaal Lee is te
-<lb n="96" facs="#z_2_eSc_line_9a01cda9"/>Richmond aangekomen. De opgaven der sterkte van de
+<lb n="90" facs="#z_2_eSc_line_ec983988"/>'t minst vertragen zullen.”</s></p>
+<p><s n="d11"><lb n="91" facs="#z_2_eSc_line_f40af9aa"/>Den <date when="1865-04-15">15den</date> liep te <placeName>Nieuw-York</placeName> het gerucht, dat de heer
+<lb n="92" facs="#z_2_eSc_line_9dbb4da9"/><persName><hi rend="italic">Adams</hi></persName> uit <placeName>Londen</placeName> teruggeroepen zou worden, om tijdelijk
+<lb n="93" facs="#z_2_eSc_line_353b4716"/>den heer <persName><hi rend="italic">Seward</hi></persName> als staats-secretaris te vervangen.</s></p>
+<p><s n="w3"><lb n="94" facs="#z_2_eSc_line_7292a608"/>Den <date when="1865-04-14">14den</date> heeft de generaal <persName><hi rend="italic">Grant</hi></persName> zijn hoofdkwartier
+<lb n="95" facs="#z_2_eSc_line_ccc8f52d"/>naar <placeName>Washington</placeName> verplaatst.</s> <s n="w4">— De generaal <persName><hi rend="italic">Lee</hi></persName> is te
+<lb n="96" facs="#z_2_eSc_line_9a01cda9"/><placeName>Richmond</placeName> aangekomen. De opgaven der sterkte van de
 <lb n="97" facs="#z_2_eSc_line_516bcf66"/>krijgsmagt, die hij tijdens zijne kapitulatie nog bijeen
 <lb n="98" facs="#z_2_eSc_line_3e935a19"/>had, verschillen zeer. Volgens sommigen, zou zijn leger
 <lb n="99" facs="#z_2_eSc_line_29170bdd"/>toen nog 30,000 man geteld hebben; volgens anderen,
-<lb n="100" facs="#z_2_eSc_line_873b3568"/>slechts 8000 man. — De generaal Sherman is den 9den
-<lb n="101" facs="#z_2_eSc_line_81c9b4d3"/>April in drie kollones van den kant van Goldsborough
-<lb n="102" facs="#z_2_eSc_line_dda2620e"/>noordwaarts opgerukt. — Johnston (van de Zuidelij-
-<lb n="103" facs="#z_2_eSc_line_4132ed32"/>ken) heeft Raleigh ontruimd en zich, zoo men meent,
-<lb n="104" facs="#z_2_eSc_line_3b67d264"/>westwaarts naar den kant van Greensborough gewend. —
-<lb n="105" facs="#z_2_eSc_line_9104c765"/>De heer Jefferson Davis heeft den 6den April (dus eenige
-<lb n="106" facs="#z_2_eSc_line_68aead3e"/>dagen vóór de kapitulatie van Lee) te Danville eene procla-
-<lb n="107" facs="#z_2_eSc_line_c1ae5d9e"/>matie uitgevaardigd, waarin hij verklaart, dat hij den
-<lb n="108" facs="#z_2_eSc_line_0db07962"/>oorlog zou voortzetten.
+<lb n="100" facs="#z_2_eSc_line_873b3568"/>slechts 8000 man.</s> <s n="a5">— De generaal <persName><hi rend="italic">Sherman</hi></persName> is den <date when="1865-04-09">9den</date>
+<lb n="101" facs="#z_2_eSc_line_81c9b4d3"/>April in drie kollones van den kant van <placeName>Goldsborough</placeName>
+<lb n="102" facs="#z_2_eSc_line_dda2620e"/>noordwaarts opgerukt.</s> <s n="a6">— <persName><hi rend="italic">Johnston</hi></persName> (van de Zuidelij<pc>-</pc>
+<lb n="103" break="no" facs="#z_2_eSc_line_4132ed32"/>ken) heeft <placeName>Raleigh</placeName> ontruimd</s> <s n="w1">en zich, zoo men meent,
+<lb n="104" facs="#z_2_eSc_line_3b67d264"/>westwaarts naar den kant van <placeName>Greensborough</placeName> gewend.</s> <s n="w2">—
+<lb n="105" facs="#z_2_eSc_line_9104c765"/>De heer <persName><hi rend="italic">Jefferson Davis</hi></persName> heeft den <date when="1865-04-06">6den</date> April (dus eenige
+<lb n="106" facs="#z_2_eSc_line_68aead3e"/>dagen vóór de kapitulatie van <persName><hi rend="italic">Lee</hi></persName>) te <placeName>Danville</placeName> eene procla<pc>-</pc>
+<lb n="107" break="no" facs="#z_2_eSc_line_c1ae5d9e"/>matie uitgevaardigd, waarin hij verklaart, dat hij den
+<lb n="108" facs="#z_2_eSc_line_0db07962"/>oorlog zou voortzetten.</s>
 </p>
     </body>
   </text>
